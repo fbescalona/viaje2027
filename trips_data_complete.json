@@ -948,7 +948,7 @@
         "Trekking selvático en el Parque Tayrona hasta las playas de Cabo San Juan del Guía",
         "Túneles del Castillo de San Felipe y atardecer en las murallas de Cartagena",
         "San Basilio de Palenque (UNESCO): tambores, lengua propia y memoria cimarrona",
-        "Navegación en kayak por manglares y baño nocturno con plancton bioluminiscente en Islas del Rosario"
+        "Decisión abierta Días 18–20: Islas del Rosario (kayak y plancton bioluminiscente) o expedición en agosto a Caño Cristales (el río de los cinco colores)"
       ],
       "days": [
         {
@@ -1569,14 +1569,14 @@
         },
         {
           "num": "Día 18",
-          "title": "Salto al Archipiélago de las Islas del Rosario (Isla Grande): Arrecifes de Coral",
-          "transp": "Lancha rápida motora privada exclusiva desde el Muelle de la Bodeguita en Cartagena surcando las aguas del Caribe hasta Isla Grande en el Parque Nacional Natural Corales del Rosario (travesía de 45 minutos).",
-          "morning": "08:30 Embarque en la lancha privada. La travesía marítima cruza la bahía de Cartagena pasando entre los fuertes coloniales de San José y San Fernando de Bocachica que custodiaban la entrada del puerto. Llegada a las aguas cristalinas de tono verde esmeralda y turquesa del Parque Natural Corales del Rosario.",
-          "afternoon": "10:00 Check-in en el eco-resort frente al mar rodeado de manglares y arrecifes. Desembarco directo en el muelle de madera. Salida inmediata en barco con instructor para realizar una sesión guiada de snorkel en el arrecife exterior protegido: nado sobre jardines de coral cerebro, corales cuerno de alce, gorgonias flotantes, rayas y peces loro de vivos colores. Almuerzo de langosta caribeña fresca a la parrilla sobre la playa.",
-          "evening": "Tarde de relax en las tumbonas bajo las palmeras o baño en las calas de arena blanca de Isla Grande (Playa Bonita o Playa Libre). Cóctel de bienvenida de coco fresco al atardecer. Cena frente al mar iluminados por velas y el sonido de las olas.",
-          "hotel": "Hotel San Pedro de Majagua / Coralina Island (2 bungalows independientes con terraza privada, suelo de madera de teca, acceso directo al mar y club náutico propio). Isla Grande, Islas del Rosario.",
+          "title": "Decisión Abierta (Días 18–20): Islas del Rosario (Caribe) vs. Caño Cristales en Agosto",
+          "transp": "Opción A (Caribe): lancha rápida privada desde el Muelle de la Bodeguita en Cartagena hasta Isla Grande (45 min). Opción B (Caño Cristales): mañana en Cartagena / Islas express y vuelo tarde CTG -> Bogotá para embarcar en vuelo matinal (07:30-09:00) BOG -> La Macarena (LMC, 1h15') con SATENA o Clic.",
+          "morning": "Como viajáis en *agosto* (el pico absoluto de floración roja de la *Macarenia clavigera* en Caño Cristales), dejamos abierta la elección de los últimos 3 días completos (Días 18–20) entre alargar el paraíso caribeño o volar al río más colorido del mundo:",
+          "afternoon": "10:00 *(En Opción A — Islas del Rosario):* Check-in en el eco-resort frente al mar en Isla Grande y salida guiada de snorkel sobre jardines de coral cerebro, cuerno de alce y peces loro. Almuerzo de langosta fresca en la playa. *(En Opción B — Caño Cristales):* Mañana tranquila en Cartagena (o pasadía corto en islas) y vuelo vespertino CTG -> Bogotá para descansar cerca del aeropuerto antes del salto matinal a La Macarena.",
+          "evening": "*(En Opción A):* Relax en Playa Bonita, cóctel de coco y cena a la luz de las velas frente al mar. *(En Opción B):* Cena andina en Bogotá (Zona G / Usaquén) y maletas preparadas con ropa ligera de trekking y sin crema solar (prohibida en Caño Cristales para proteger las algas).",
+          "hotel": "Opción A: Hotel San Pedro de Majagua / Coralina Island (Isla Grande). | Opción B: Courtyard by Marriott Bogota Airport / Grand Hyatt Bogotá.",
           "gastro": "*Langosta caribeña* a la brasa con mantequilla de ajo y limón, arroz con coco y patacones crujientes.",
-          "links": "Hotel San Pedro de Majagua: https://www.hotelmajagua.com",
+          "links": "Hotel San Pedro de Majagua: https://www.hotelmajagua.com | Caño Cristales Oficial: https://www.parquesnacionales.gov.co",
           "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Cocolise_Isla_Resort%2C_Islas_del_Rosario_%2823938738774%29.jpg/960px-Cocolise_Isla_Resort%2C_Islas_del_Rosario_%2823938738774%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "tags": [
             "Naturaleza & Aventura",
@@ -1596,19 +1596,57 @@
               "desc": "Aguas cristalinas y arena blanca en Playa Blanca y las islas"
             },
             {
-              "caption": "Arrecife de coral cuerno de alce y fauna marina en aguas cristalinas del Caribe",
-              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Peces_en_el_Arrecife_de_Coral_en_Baru.jpg/960px-Peces_en_el_Arrecife_de_Coral_en_Baru.jpg",
-              "name": "Arrecife de coral cuerno de alce y fauna marina en aguas cristalinas del Caribe",
-              "desc": "Arrecife de coral cuerno de alce y fauna marina en aguas cristalinas del Caribe"
+              "caption": "Opción B (Agosto): Los colores rojos y fucsias de Los Ochos en Caño Cristales",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Los_Ocho_en_Ca%C3%B1o_Cristales.jpg/960px-Los_Ocho_en_Ca%C3%B1o_Cristales.jpg",
+              "name": "Opción B (Agosto): Los colores rojos y fucsias de Los Ochos en Caño Cristales",
+              "desc": "Opción B (Agosto): Los colores rojos y fucsias de Los Ochos en Caño Cristales"
             }
-          ]
+          ],
+          "decision": {
+            "title": "⚖️ Comparativa Decisión Abierta (Días 18–20): ¿Caribe Completo o Caño Cristales?",
+            "options": [
+              {
+                "badge": "OPCIÓN A · CARIBE RELAX",
+                "theme": "blue",
+                "name": "Islas del Rosario (2 Noches) + Cartagena Final",
+                "meta": "🚤 Lancha 45' · 🏝️ Arrecifes + Plancton · 😌 Ritmo Relajado",
+                "desc": "Dos noches en eco-resort de Isla Grande (snorkel en coral, kayaks por manglares de Orika y baño nocturno con plancton bioluminiscente) más tarde de compras y cena de gala en Cartagena.",
+                "pros": [
+                  "Cero vuelos internos adicionales ni madrugones logísticos",
+                  "2 días reales de descanso caribeño tras los trekkings de Tatacoa, Cocora y Tayrona",
+                  "Mismo presupuesto base sin suplementos de vuelos regionales"
+                ],
+                "cons": [
+                  "Más días seguidos de Caribe después de haber estado en Tayrona",
+                  "Se queda fuera Caño Cristales pese a viajar en su mejor mes del año (agosto)"
+                ]
+              },
+              {
+                "badge": "OPCIÓN B · PICO DE AGOSTO",
+                "theme": "green",
+                "name": "Expedición Caño Cristales (La Macarena)",
+                "meta": "✈️ Vuelo BOG–LMC (1h15') · 🌈 Río de los 5 Colores · 🔥 Épica Natural",
+                "desc": "Día 18 tarde vuelo CTG -> BOG (noche junto a El Dorado); Día 19 vuelo matinal BOG -> La Macarena + Caño Cristalitos; Día 20 trekking completo por Caño Cristales (Los Ochos, Piscina del Turista, Cascada de los Cuarzos); Día 21 vuelta LMC -> BOG con margen para el vuelo a España.",
+                "pros": [
+                  "Agosto es el momento cumbre de floración roja, fucsia y amarilla del río",
+                  "Contraste paisajístico brutal frente al Caribe (serranía del Meta / Orinoquía)",
+                  "Acceso exclusivo con cupos diarios limitados por Cormacarena"
+                ],
+                "cons": [
+                  "Suplemento aproximado de ~220–280 € p.p. (vuelos SATENA/Clic + tasas + guía obligatorio)",
+                  "Vuelos pequeños sujetos a meteorología visual en La Macarena (solo operan por la mañana)",
+                  "Reduce el tiempo de playa y compras finales en Cartagena / Islas del Rosario"
+                ]
+              }
+            ]
+          }
         },
         {
           "num": "Día 19",
           "title": "Islas del Rosario: Laberintos de Manglar y Noche Mágica de Plancton Bioluminiscente",
           "transp": "Kayaks de mar dobles y lancha tradicional de madera para la excursión nocturna.",
           "morning": "08:30 Travesía matutina en kayak de mar guiada por un barquero nativo de la comunidad de Orika: navegación silenciosa adentrándose por los estrechos canales naturales de manglar rojo que cruzan el corazón de Isla Grande hasta la escondida *Laguna del Silencio*. Observación de esponjas marinas, estrellas de mar gigantes y aves marinas pescadoras (garzas blancas y fragatas).",
-          "afternoon": "12:00 Almuerzo marinero en la aldea comunitaria de Orika, conociendo los proyectos locales de reforestación de manglares y protección de tortugas marinas. Tarde libre para practicar paddle surf, submarinismo en pecios cercanos o simplemente descansar con un buen libro de Gabriel García Márquez bajo la sombra tropical.",
+          "afternoon": "12:00 Almuerzo marinero en la aldea comunitaria de Orika, conociendo los proyectos locales de reforestación de manglares y protección de tortugas marinas. Tarde libre para practicar paddle surf, submarinismo en pecios cercanos o simplemente descansar con un buen libro de Gabriel García Márquez bajo la sombra tropical. *(Si elegís Opción B — Caño Cristales: vuelo matinal 07:30–08:30 Bogotá -> La Macarena, paseo en lancha por el río Guayabero y caminata de tarde en Caño Cristalitos / Mirador).*",
           "evening": "19:30 Experiencia Cumbre Nocturna: Excursión en barca tradicional sin luces artificiales hacia la *Laguna Encantada*. Baño nocturno en aguas cálidas para presenciar el fenómeno mágico del *Plancton Bioluminiscente*: millones de microorganismos dinoflagelados que reaccionan al movimiento emitiendo destellos de luz fosforescente verde azulada (cada brazada, giro de la mano o pataleo bajo el agua crea una estela luminosa como de estrellas líquidas en la oscuridad). Regreso al resort con la emoción a flor de piel.",
           "hotel": "Hotel San Pedro de Majagua / Coralina Island (segunda noche en Islas del Rosario).",
           "gastro": "Cena romántica en el muelle: pescado mero al vapor con jengibre y coco fresco con chips de plátano verde.",
@@ -1643,8 +1681,8 @@
           "title": "De las Islas a Cartagena – Compras de Artesanías de Autor y Cena de Gala",
           "transp": "Mañana en las islas. Lancha rápida privada de regreso desde Isla Grande hasta el Muelle de la Bodeguita en Cartagena (salida 14:30, 45 min). Traslados locales en vehículo privado.",
           "morning": "08:30 Último baño matutino en las aguas caribeñas de Isla Grande. Desayuno con frutas tropicales, arepa de huevo y café colombiano de altura mirando al mar. Tiempo libre para disfrutar de la playa y el arrecife del eco-resort.",
-          "afternoon": "12:30 Almuerzo marinero de despedida en la isla. A las 14:30, embarque en la lancha rápida de retorno a Cartagena. Llegada y check-in en el hotel del centro histórico. Tarde para compras seleccionadas: joyerías certificadas de esmeraldas (opción Museo de la Esmeralda), mochilas Wayuu de La Guajira tejidas en un solo hilo y microlotes de café de especialidad.",
-          "evening": "20:00 Cena de Gala de Despedida en el legendario claustro colonial del *Restaurante 1621* (en el antiguo convento de Santa Clara), una experiencia sensorial de alta cocina maridada. Último brindis por Colombia sobre las murallas.",
+          "afternoon": "12:30 Almuerzo marinero de despedida en la isla. A las 14:30, embarque en la lancha rápida de retorno a Cartagena. Llegada y check-in en el hotel del centro histórico. Tarde para compras seleccionadas: joyerías certificadas de esmeraldas (opción Museo de la Esmeralda), mochilas Wayuu de La Guajira tejidas en un solo hilo y microlotes de café de especialidad. *(Si elegís Opción B — Caño Cristales: jornada estrella completa caminando por los brazos de siete colores —Los Ochos, Piscina del Turista y Cascada de los Cuarzos— bañándose en pozas cristalinas autorizadas).*",
+          "evening": "20:00 Cena de Gala de Despedida en el legendario claustro colonial del *Restaurante 1621* (en el antiguo convento de Santa Clara), una experiencia sensorial de alta cocina maridada. Último brindis por Colombia sobre las murallas. *(En Opción B: cena llanera tradicional en La Macarena con carne a la llanera y música de arpa y joropo; el Día 21 vuelo matinal directo La Macarena -> Bogotá para enlazar con España).*",
           "hotel": "Bastión Luxury Hotel / Sofitel Legend Santa Clara (2 habitaciones de categoría superior en pleno centro amurallado).",
           "gastro": "Menú degustación en *Restaurante 1621*: corvina en costra de achiote con espuma de plátano maduro y volcán de chocolate amargo de Tumaco.",
           "links": "Restaurante 1621 Santa Clara: https://www.sofitellegendsantaclara.com/restaurante-1621/",
@@ -1732,6 +1770,11 @@
           "icon": "💵",
           "title": "Efectivo (COP), Seguridad y Propinas",
           "text": "Llevad pesos en efectivo para Willys en Salento, Tayrona, Tatacoa y mercados (cajeros Bancolombia dentro de centros comerciales). En ciudades usad siempre Uber/Cabify. La propina voluntaria habitual en mesa es el 10%."
+        },
+        {
+          "icon": "🌈",
+          "title": "Decisión Días 18–20: Caribe vs. Caño Cristales",
+          "text": "En agosto Caño Cristales está en plena floración. Podéis mantener 2 noches de relax en Islas del Rosario (Opción A) o volar vía Bogotá a La Macarena (Opción B, +220–280 € p.p.). En Caño Cristales está estrictamente prohibido usar crema solar o repelente dentro del río."
         }
       ]
     },
