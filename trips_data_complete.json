@@ -59,22 +59,26 @@
         {
           "name": "Lechón de Cebú",
           "desc": "Cerdo entero asado a la brasa aromatizado con citronela, ajo y laurel.",
-          "tag": "Plato Nacional"
+          "tag": "Plato Nacional",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lechon_Cebu_%28whole%29_in_MCIA%2C_Cebu.jpg/960px-Lechon_Cebu_%28whole%29_in_MCIA%2C_Cebu.jpg"
         },
         {
           "name": "Kinilaw de Atún",
           "desc": "Ceviche filipino macerado en vinagre de coco, lima calamansi y jengibre.",
-          "tag": "Costero"
+          "tag": "Costero",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Kinilaw_%28Philippine_raw_fish_in_citrus_juices_and_vinegar%29.jpg/960px-Kinilaw_%28Philippine_raw_fish_in_citrus_juices_and_vinegar%29.jpg"
         },
         {
           "name": "Chicken Adobo",
           "desc": "Pollo cocinado a fuego lento con soja, vinagre negro, ajo y pimienta en grano.",
-          "tag": "Tradicional"
+          "tag": "Tradicional",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chicken_adobo.jpg/960px-Chicken_adobo.jpg"
         },
         {
           "name": "Halo-Halo Supremo",
           "desc": "Postre de hielo raspado con ube, leche evaporada, jalea de coco y flan.",
-          "tag": "Dulce"
+          "tag": "Dulce",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Halo-Halo.jpg/960px-Halo-Halo.jpg"
         }
       ],
       "highlights": [
@@ -910,22 +914,26 @@
         {
           "name": "Ajiaco Santafereño",
           "desc": "Sopa tradicional de tres papas andinas con pollo, alcaparras y crema de leche.",
-          "tag": "Bogotá"
+          "tag": "Bogotá",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Ajiaco%2C_El_Colonial%2C_Nemoc%C3%B3n%2C_Colombia.jpg/960px-Ajiaco%2C_El_Colonial%2C_Nemoc%C3%B3n%2C_Colombia.jpg"
         },
         {
           "name": "Bandeja Paisa Completa",
           "desc": "Frijoles, chicharrón crujiente, carne molida, plátano maduro, arepa y aguacate.",
-          "tag": "Antioquia"
+          "tag": "Antioquia",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Bandeja_paisa_antioque%C3%B1a%2C_Colombia.jpg/960px-Bandeja_paisa_antioque%C3%B1a%2C_Colombia.jpg"
         },
         {
           "name": "Cazuela de Mariscos",
           "desc": "Guiso cremoso de langostinos, calamares y pescado fresco con leche de coco.",
-          "tag": "Caribe"
+          "tag": "Caribe",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Cazuela_de_mariscos.jpg/960px-Cazuela_de_mariscos.jpg"
         },
         {
           "name": "Frutas Exóticas de Mercado",
           "desc": "Degustación de lulo, maracuyá, granadilla, feijoa, uchuva y guanábana.",
-          "tag": "Sensorial"
+          "tag": "Sensorial",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Market_in_Bogot%C3%A1.jpg/960px-Market_in_Bogot%C3%A1.jpg"
         }
       ],
       "highlights": [
@@ -1724,13 +1732,13 @@
         "best_season": "Septiembre a Noviembre / Abril a Junio",
         "budget_note": "Expedición Familiar Confort: ~3.170€ - 3.770€ p.p. (Ref. suelo mochilero extremo: ~1.934€)"
       },
-      "dna_match": "Adaptado con vuestra pasión declarada por la tecnología: enlazamos las cumbres históricas de China (Ciudad Prohibida, Gran Muralla de Jinshanling, 8.000 Guerreros de Xi'an) y sus paisajes de leyenda (trekking de 2 días en el cañón del Salto del Tigre, pilares flotantes de Avatar en Zhangjiajie y balsa en Yangshuo) con una inmersión futurista en Shenzhen, la capital mundial del hardware y la robótica. En apenas 3 horas de tren bala directo desde Yangshuo llegaréis a Huaqiangbei (el mayor mercado de electrónica del mundo), la sede mundial de drones DJI con jaulas de vuelo, el mirador del rascacielos Ping An (599m), taxis autónomos sin conductor y entrega de comida con drones.",
+      "dna_match": "Adaptado con vuestra pasión declarada por la tecnología: enlazamos las cumbres históricas de China (Ciudad Prohibida, Gran Muralla a elegir entre Jinshanling o Mutianyu, 8.000 Guerreros de Xi'an) y sus paisajes de leyenda (trekking de 2 días en el cañón del Salto del Tigre, pilares flotantes de Avatar en Zhangjiajie y balsa en Yangshuo) con una inmersión futurista en Shenzhen, la capital mundial del hardware y la robótica. En apenas 3 horas de tren bala directo desde Yangshuo llegaréis a Huaqiangbei (el mayor mercado de electrónica del mundo), la estación Gangxia North, HAUS NOWHERE, la sede mundial de drones DJI con jaulas de vuelo, el mirador del rascacielos Ping An (599m), la librería Zhongshuge en OH Bay, taxis autónomos y entrega de comida con drones.",
       "gallery": [
         {
-          "title": "Gran Muralla de Jinshanling",
+          "title": "Gran Muralla: Jinshanling o Mutianyu",
           "location": "Hebei / Pekín",
           "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/20090529_Great_Wall_8185.jpg/1280px-20090529_Great_Wall_8185.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "desc": "Tramo semi-salvaje y fotogénico que serpentea por las crestas sin aglomeraciones."
+          "desc": "Decisión abierta para el Día 3: trekking salvaje y fotogénico sin aglomeraciones (Jinshanling) o acceso cómodo con teleférico y bajada en tobogán alpino (Mutianyu)."
         },
         {
           "title": "Montañas de Avatar (Zhangjiajie)",
@@ -1767,27 +1775,31 @@
         {
           "name": "Pato Laqueado Pekinés",
           "desc": "Piel dorada ultra crujiente servida en finas crepes al vapor con salsa dulce de judía.",
-          "tag": "Pekín"
+          "tag": "Pekín",
+          "img": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Quanjude_roastduck.JPG"
         },
         {
           "name": "Dim Sum Cantonés de Autor",
           "desc": "Bocaditos al vapor de marisco y cerdo servidos en mesas inteligentes en Shenzhen.",
-          "tag": "Shenzhen"
+          "tag": "Shenzhen",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Chinese_Dim_Sum_Siu_Maai_60401.jpg/960px-Chinese_Dim_Sum_Siu_Maai_60401.jpg"
         },
         {
           "name": "Sichuan Hotpot Volcánico",
           "desc": "Caldero con caldo aromatizado con decenas de chiles y pimienta entumecedora de Sichuan.",
-          "tag": "Chengdu"
+          "tag": "Chengdu",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Chengdu_Hot_Pot_Yuanyangguo_style_2019.jpg/960px-Chengdu_Hot_Pot_Yuanyangguo_style_2019.jpg"
         },
         {
           "name": "Xiaolongbao al Vapor",
           "desc": "Bocaditos de masa finísima rellenos de carne picada y caldo hirviendo de jamón curado.",
-          "tag": "Shanghái"
+          "tag": "Shanghái",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Crab_xiaolongbao_in_shanghai.jpg/960px-Crab_xiaolongbao_in_shanghai.jpg"
         }
       ],
       "highlights": [
         "Inmersión en los misterios imperiales de la Ciudad Prohibida y el Templo del Cielo en Pekín",
-        "Gran Trekking panorámico de 4 horas por la sección salvaje de la Gran Muralla en Jinshanling",
+        "Gran Muralla China a elegir: Trekking panorámico salvaje en Jinshanling (4h) o confort en Mutianyu con teleférico y tobogán alpino",
         "Viaje a 350 km/h en tren bala Fuxing hasta la cuna de la Ruta de la Seda en Xi'an",
         "Frente a frente con los 8.000 Guerreros de Terracota del Emperador Qin (UNESCO)",
         "Recorrido completo en bicicleta sobre los 14 km de la colosal Muralla Antigua de Xi'an",
@@ -1796,7 +1808,7 @@
         "Subida vertiginosa en el Ascensor Bailong de 326m y pilares flotantes de Avatar en Zhangjiajie",
         "Cruce del puente colgante de cristal y descenso de 999 escalones en Tianmen",
         "Crucero por el Río Li y balsas tradicionales de bambú por el río Yulong en Yangshuo",
-        "Shenzhen: peregrinaje tecnológico a Huaqiangbei (la meca del hardware) y mirador Ping An (599m)",
+        "Shenzhen: peregrinaje tecnológico a Huaqiangbei, estación Gangxia North, HAUS NOWHERE, Ping An (599m) y librería Zhongshuge",
         "Sede mundial de drones DJI con jaulas de vuelo y entrega de comida con drones en parques",
         "Shanghái de vanguardia y traslado al aeropuerto en el tren de levitación magnética Maglev a 431 km/h"
       ],
@@ -1841,9 +1853,9 @@
           "num": "Día 2",
           "title": "Pekín Imperial: Ciudad Prohibida (UNESCO), Parque Jingshan y Templo del Cielo",
           "transp": "Desplazamientos integrados en el moderno metro de Pekín y caminata guiada.",
-          "morning": "07:30 Entrada por la imponente Plaza de Tiananmen (la plaza pública más grande del mundo) bajo el icónico retrato de Mao. Acceso a la colosal *Ciudad Prohibida* (Palacio Imperial de las dinastías Ming y Qing, declarado Patrimonio de la Humanidad por la UNESCO): visita exhaustiva de 4 horas recorriendo el eje ceremonial central (Puerta del Mediodía, Salón de la Suprema Armonía, Salón de la Armonía Media y Salón de la Armonía Preservada), así como los patios privados de las concubinas, el Jardín Imperial y la Galería de los Tesoros con los sellos de jade imperiales.",
-          "afternoon": "12:00 Salida por la Puerta Norte y subida a la Colina del Carbón en el *Parque Jingshan*: la atalaya más elevada del centro histórico, desde donde se contempla la vista panorámica más espectacular y conmovedora sobre el océano infinito de tejados de teja amarilla dorada de la Ciudad Prohibida. Almuerzo tradicional en *Deyuan Roast Duck* o fideos de pasta de soja frita (*Zhajiangmian*).",
-          "evening": "14:30 Visita al *Templo del Cielo* (Tiantan): obra maestra absoluta de la arquitectura ritual Ming, donde los emperadores oraban dos veces al año por las cosechas. Recorrido por el Salón de Oración por las Buenas Cosechas (erigido enteramente en madera policromada sin un solo clavo), la Bóveda Imperial del Cielo y la Piedra del Triple Eco. Paseo por los jardines del parque observando a los jubilados locales practicando tai chi, caligrafía con agua en el suelo y danzas tradicionales. Cena ligera en los hutongs.",
+          "morning": "07:30 Acceso temprano hacia la imponente *Ciudad Prohibida* (Palacio Imperial de las dinastías Ming y Qing, UNESCO). ⚠️ *Regla oficial obligatoria:* el recinto es estrictamente *unidireccional de Sur a Norte* (no se puede entrar desde Jingshan). Para evitar la cola masiva de control de la Plaza de Tiananmen si no queréis entrar a la plaza, podéis rodear por los accesos laterales (ej. Donghuamen) hasta la entrada sur oficial en la *Puerta Meridiana (Wumen)*. Visita exhaustiva de 4 horas recorriendo el eje ceremonial central (Salón de la Suprema Armonía, Armonía Media y Armonía Preservada), los patios privados, el Jardín Imperial y la Galería de los Tesoros.",
+          "afternoon": "12:00 Salida obligatoria por la Puerta Norte (*Shenwumen*) y cruce peatonal directo hacia la Colina del Carbón en el *Parque Jingshan*: la atalaya más elevada del centro histórico, desde donde se contempla la vista panorámica más espectacular sobre el océano infinito de tejados dorados de la Ciudad Prohibida. Almuerzo tradicional en *Siji Minfu* o *Deyuan Roast Duck* / fideos *Zhajiangmian*.",
+          "evening": "14:30 Visita al *Templo del Cielo* (Tiantan): obra maestra ritual Ming donde los emperadores oraban por las cosechas. 🧭 *Truco de Puertas:* si llegáis en taxi/Didi, *entrad por la Puerta Sur y salid por la Puerta Norte* para seguir el eje ceremonial imperial esquivando las masas de autobuses turísticos de la Puerta Este (si venís en Metro Línea 5, la Puerta Este *Tiantandongmen* es la más directa y animada). Imprescindible sacar el *Ticket Combinado* para entrar al Salón de Oración por las Buenas Cosechas (construido en madera sin un solo clavo), la Bóveda Imperial y la Piedra del Triple Eco *(nota: los pabellones interiores cierran los lunes)*. Cena ligera en los hutongs.",
           "hotel": "The Orchid Hotel Beijing (segunda noche en Pekín).",
           "gastro": "*Zhajiangmian* (fideos gruesos frescos con salsa densa de cerdo y soja fermentada con brotes de soja y rábano crujiente).",
           "links": "Ciudad Prohibida Oficial: https://www.dpm.org.cn | Templo del Cielo: https://whc.unesco.org/en/list/881/",
@@ -1874,14 +1886,14 @@
         },
         {
           "num": "Día 3",
-          "title": "La Gran Muralla Salvaje: Gran Trekking Panorámico de Jinshanling a Simatai",
-          "transp": "Vehículo privado con conductor exclusivo desde Pekín hacia el noreste, adentrándose en las montañas de Hebei hasta la sección de Jinshanling (140 km, 2h30' por trayecto).",
-          "morning": "06:30 Salida muy temprana de Pekín para llegar a primera hora a la sección de *Jinshanling*: a diferencia del tramo excesivamente turístico y abarrotado de Badaling, Jinshanling ofrece el equilibrio perfecto entre torres de vigilancia de ladrillo y granito magníficamente conservadas y tramos semi-salvajes cubiertos de vegetación, serpentando sobre las afiladas crestas de montañas agrestes sin aglomeraciones.",
-          "afternoon": "09:30 Gran Trekking por la Gran Muralla (4 horas de caminata, 7 km de longitud, continuos subibajas de escalones empinados): paso por la Torre Zhuanduokou, la Torre General, la Torre de los Cinco Ojos y la Torre de la Pequeña Flor de Loto. Cada recodo ofrece perspectivas visuales de vértigo sobre la muralla perdiéndose en el horizonte brumoso. Sesión de picnic ligero sobre las losas de piedra centenarias de una de las torres de vigilancia.",
-          "evening": "14:30 Descenso en teleférico o por sendero rural. Almuerzo montañés campesino en una aldea al pie de la muralla (verduras silvestres salteadas, huevos de corral y tofu a la cazuela). Regreso a Pekín a media tarde. A las 19:30, asistencia opcional al asombroso espectáculo de acrobacias tradicionales en el *Chaoyang Theatre* (equilibristas, contorsionistas y la jaula con 8 motoristas girando a toda velocidad).",
+          "title": "Gran Muralla China: Decisión Abierta entre Jinshanling (Salvaje) o Mutianyu (Tobogán)",
+          "transp": "Vehículo privado con conductor exclusivo desde Pekín (descartamos Badaling por masificada). Trayecto según opción elegida: Opción A hacia Jinshanling (140 km al noreste, ~2h30' por trayecto) o Opción B hacia Mutianyu (75 km, ~1h30' por trayecto).",
+          "morning": "Excursión privada de día completo a la Gran Muralla (descartamos Badaling por masificada). Dejamos abierta la elección entre estos dos sectores excelentes según lo que nos apetezca priorizar:",
+          "afternoon": "13:30 Fin de la ruta elegida (descenso en teleférico/sendero en Jinshanling o en el tobogán alpino en Mutianyu). Almuerzo montañés campesino en una aldea local al pie de la muralla (verduras silvestres salteadas, trucha a la brasa o huevos de corral y tofu a la cazuela).",
+          "evening": "Regreso en vehículo privado a Pekín a media tarde (llegada más temprana si se elige Mutianyu, ideal para descansar o pasear por Wangfujing). A las 19:30, asistencia opcional al asombroso espectáculo de acrobacias tradicionales en el *Chaoyang Theatre*.",
           "hotel": "The Orchid Hotel Beijing (tercera noche en Pekín).",
           "gastro": "Platos caseros de montaña en la base de la muralla: berenjena caramelizada con ajo y jengibre (*Yuxiang Qiezi*) y albóndigas de cordero.",
-          "links": "Gran Muralla Jinshanling: http://www.jinshanlinggreatwall.com | Chaoyang Theatre: https://www.chaoyangtheatre.com",
+          "links": "Jinshanling: http://www.jinshanlinggreatwall.com | Mutianyu: https://www.mutianyugreatwall.com | Chaoyang Theatre: https://www.chaoyangtheatre.com",
           "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/20090529_Great_Wall_8125.jpg/960px-20090529_Great_Wall_8125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "tags": [
             "Naturaleza & Aventura"
@@ -1905,13 +1917,50 @@
               "name": "Destreza milenaria y equilibrios en el célebre espectáculo de acrobacias de Pekín",
               "desc": "Destreza milenaria y equilibrios en el célebre espectáculo de acrobacias de Pekín"
             }
-          ]
+          ],
+          "decision": {
+            "title": "⚖️ Comparativa Decisión Abierta: ¿Jinshanling o Mutianyu?",
+            "options": [
+              {
+                "badge": "OPCIÓN A · TREKKING ÉPICO",
+                "theme": "green",
+                "name": "Jinshanling a Simatai (Semi-Salvaje)",
+                "meta": "📍 140 km (2h30' i/v) · 🚶 4h / 7 km · 🔥 Exigencia Alta",
+                "desc": "Salida temprana (06:30) para caminar por torres Ming conservadas y tramos salvajes sin restaurar (Torre Zhuanduokou, Torre General y Torre de los Cinco Ojos).",
+                "pros": [
+                  "Casi sin turistas ni aglomeraciones",
+                  "Máxima autenticidad y paisajes agrestes de vértigo",
+                  "Fotografía espectacular serpenteando crestas montañosas"
+                ],
+                "cons": [
+                  "5 horas totales de carretera (2h30' ida + 2h30' vuelta)",
+                  "Escalinatas muy empinadas e irregulares; menos servicios"
+                ]
+              },
+              {
+                "badge": "OPCIÓN B · CONFORT & TOBOGÁN",
+                "theme": "blue",
+                "name": "Mutianyu (Teleférico + Tobogán)",
+                "meta": "📍 75 km (1h30' i/v) · 🚡 2h30-3h · ⚡ Exigencia Media",
+                "desc": "Salida cómoda (07:30), subida en teleférico o telesilla hasta las torres 6–14, paseo rodeado de bosques hasta la Torre 20 y bajada en tobogán metálico alpino (1.580 m).",
+                "pros": [
+                  "A solo 1h30' de Pekín (ahorramos 2h de trayecto)",
+                  "Menos desgaste físico antes de los trekkings de Yunnan",
+                  "Descenso súper divertido en el tobogán alpino"
+                ],
+                "cons": [
+                  "Tramo totalmente restaurado (menos sensación de ruina salvaje)",
+                  "Más afluencia turística que Jinshanling (muy por debajo de Badaling)"
+                ]
+              }
+            ]
+          }
         },
         {
           "num": "Día 4",
           "title": "Palacio de Verano, Templo de los Lamas y Tren de Alta Velocidad Fuxing a Xi'an",
           "transp": "Visitas matinales en metro/van. A las 15:30, traslado a la estación Beijing West (Beijingxi). Embarque en el Tren de Alta Velocidad Fuxing G-Train (velocidad de crucero 350 km/h, trayecto de 1.200 km en solo 4h20' de confort absoluto). Llegada a la estación Xi'an North (Xi'anbei) a las 20:30. Traslado privado al hotel.",
-          "morning": "08:00 Visita matinal al *Palacio de Verano* (Yiheyuan): el gigantesco refugio estival de la corte imperial. Paseo por el Gran Corredor (galería de madera lacada de 728 metros decorada con más de 14.000 pinturas tradicionales), el curioso Barco de Mármol de la emperatriz Cixi y paseo en barca tradicional de dragón cruzando las aguas del Lago Kunming.",
+          "morning": "08:00 Visita matinal al *Palacio de Verano* (Yiheyuan): el gigantesco refugio estival imperial de casi 300 hectáreas. 🧭 *Ruta lineal recomendada (Este → Norte):* entrar por la *Puerta del Palacio Este (East Palace Gate, Metro Xiyuan)* para ver primero el área palaciega formal, recorrer el *Gran Corredor* (galería lacada de 728 m con más de 14.000 pinturas), subir la *Colina de la Longevidad* hasta la Torre del Incienso Budista y el Barco de Mármol, descender por la tranquila cara norte (Calle Suzhou) y *salir por la Puerta Norte (Beigongmen, Metro Línea 4)*, evitando volver sobre vuestros pasos. *(Nota: sacar el Ticket Combinado y evitar lunes, cuando cierran los edificios interiores)*.",
           "afternoon": "11:30 Visita al *Templo de los Lamas* (Yonghegong): el monasterio budista tibetano más grandioso fuera del Tíbet, con sus patios impregnados del aroma a incienso de sándalo y el gigantesco Buda Maitreya de 18 metros tallado en un solo tronco de sándalo blanco (récord Guinness). Almuerzo vegetariano budista en el restaurante con estrella Michelin *King's Joy* o en un restaurante local cercano.",
           "evening": "15:00 Recogida del equipaje en el hotel y traslado a la estación de ferrocarril de Pekín Oeste. Experiencia fascinante a bordo de los trenes Fuxing de última generación: silencio total, asientos reclinables, enchufes y wifi mientras el tren surca la Gran Llanura del Norte de China a 350 km/h. Llegada a Xi'an, la legendaria Chang'an, capital de 13 dinastías imperiales y punto de partida de la Ruta de la Seda. Check-in y primer paseo nocturno frente a las murallas iluminadas.",
           "hotel": "Grand Noble Hotel Xi'an / Mercure Xian Downtown (2 habitaciones ejecutivas en excelente ubicación céntrica dentro del recinto amurallado, cerca de la Torre de la Campana). Dongdajie, Xi'an.",
@@ -2202,7 +2251,7 @@
           "transp": "Traslado local privado hacia el valle de Wulingyuan. Día de ritmo más relajado para recuperar fuerzas del trekking alpino.",
           "morning": "09:30 Desayuno buffet relajado en el hotel. Paseo tranquilo por el pintoresco arroyo Xibu (Xibu Street): una recreación peatonal de aldea tradicional de la minoría Tujia, con canales de agua, norias de madera, talleres de dulces tradicionales de azúcar estirado a mano y tiendas de artesanía de plata.",
           "afternoon": "13:00 Almuerzo degustando la gastronomía de Hunan (célebre por sus sabores aromáticos especiados). Tarde dedicada a un masaje tradicional chino de reflexología podal y espalda en el spa del hotel para dejar las piernas en perfectas condiciones antes de afrontar los días de exploración en los parques geológicos.",
-          "evening": "Paseo al atardecer contemplando las primeras siluetas de las colosales torres de arenisca que custodian la entrada al valle de Wulingyuan. Cena en un restaurante típico Tujia con espectáculo de cantos polifónicos de montaña.",
+          "evening": "Paseo al atardecer contemplando las primeras siluetas de las colosales torres de arenisca que custodian la entrada al valle de Wulingyuan. Cena en un restaurante típico Tujia con cantos polifónicos. 💡 *Extra opcional si queda energía:* tomar el tren bala directo desde Zhangjiajie West hasta *Furong Town* (35–50 min) para cenar viendo sus casas colgantes iluminadas sobre la cascada nocturna y regresar esa misma noche.",
           "hotel": "Pullman Zhangjiajie Hotel (segunda noche en Wulingyuan).",
           "gastro": "*Sanxiaguo de Zhangjiajie* (plato tradicional Tujia servido en cazuela caliente con panceta de cerdo estofada, intestino crujiente, setas y verduras de raíz).",
           "links": "Parque Nacional Wulingyuan UNESCO: https://whc.unesco.org/en/list/640/",
@@ -2381,7 +2430,7 @@
           "title": "Yangshuo Rural: Balsas de Bambú en el Río Yulong, Moon Hill y Luz de Sanjie Liu",
           "transp": "Balsas tradicionales de bambú artesanales para 2 personas impulsadas con pértiga por barquero local. Bicicletas y furgoneta privada.",
           "morning": "07:30 Navegación tradicional en *Balsas de Bambú por el Río Yulong*: a diferencia de los grandes barcos del río Li, aquí solo se navega en pequeñas balsas de bambú artesanales sin motor impulsadas manualmente con una pértiga por un remero campesino. Durante 1h30' se deslizan en absoluto silencio por aguas cristalinas, sorteando pequeños azudes o diques de piedra donde la balsa desciende provocando una divertida salpicadura de agua fresca.",
-          "afternoon": "10:30 Ruta en bicicleta hacia la *Colina de la Luna* (Moon Hill): ascenso a pie de 800 escalones de piedra a la sombra del bosque de bambú hasta alcanzar el gigantesco arco de roca natural circular que corona la montaña semejando una luna llena. Las vistas de 360° sobre el océano de pináculos kársticos de Yangshuo son inolvidables. Almuerzo campestre en la aldea de Moon Hill. (💡 *Plan B por Lluvia / Alternativa Arqueológica de Élite:* Si amanece con lluvias torrenciales de agosto en la cuenca fluvial de Leshan, sustituir la visita por el *Museo de Sanxingdui*, a 40 min de Chengdu: uno de los hallazgos arqueológicos más enigmáticos del siglo XX, con las colosales máscaras de bronce de ojos desorbitados y árboles de la vida de hace más de 3.000 años de la civilización Shu).",
+          "afternoon": "10:30 Ruta en bicicleta hacia la *Colina de la Luna* (Moon Hill): ascenso a pie de 800 escalones de piedra a la sombra del bosque de bambú hasta alcanzar el gigantesco arco de roca natural circular que corona la montaña semejando una luna llena. Las vistas de 360° sobre el océano de pináculos kársticos de Yangshuo son inolvidables. Almuerzo campestre en la aldea de Moon Hill.",
           "evening": "15:00 Tarde libre: opción de clase práctica de cocina cantonesa/guangxi en una granja orgánica o relax en la piscina del resort. A las 19:30, asistencia al colosal espectáculo nocturno al aire libre *Impression Sanjie Liu*: dirigido por el cineasta Zhang Yimou (director de la ceremonia inaugural de los Juegos de Pekín), el escenario natural son las propias aguas del río Li y 12 colinas kársticas iluminadas con potentes focos, con más de 600 campesinos y pescadores locales actuando sobre barcas al ritmo de melodías populares.",
           "hotel": "Yangshuo Mountain Retreat / Alila Sugar House (segunda noche en Yangshuo).",
           "gastro": "Pato con brotes de bambú tierno y rollitos de caracol de río rellenos de carne picada y menta salvaje.",
@@ -2417,7 +2466,7 @@
           "transp": "Traslado matinal en van desde Yangshuo a la estación de Yangshuo o Guilin (30'-45'). Tren de Alta Velocidad Fuxing G-Train directo Yangshuo/Guilin -> Shenzhen North (Shenzhenbei) en solo 3 horas y 15 minutos (550 km a 300 km/h). Traslado en metro de última generación o taxi autónomo al distrito financiero de Futian / Nanshan.",
           "morning": "08:30 Salida en tren bala directo surcando las provincias de Guangxi y Guangdong rumbo a la capital tecnológica de China: Shenzhen. Llegada al mediodía a la estación Shenzhen North. Check-in en un hotel ultramoderno con domótica integrada y robots asistentes en el vestíbulo.",
           "afternoon": "14:00 Gran Inmersión en *Huaqiangbei (华强北)*: el mayor mercado de electrónica y hardware del planeta, un laberinto cibernético de rascacielos comerciales interconectados (SEG Electronics Market, Huaqiang Electronic World). Aquí late el corazón de la innovación global: plantas enteras dedicadas a microchips, placas base customizadas, sensores IoT, piezas de robótica avanzada, drones de competición DIY, componentes de impresión 3D, gadgets de última hornada antes de llegar a occidente y herramientas de prototipado rápido.",
-          "evening": "17:30 Ascenso al rascacielos *Ping An Finance Centre* (el 4º rascacielos más alto del planeta con 599 metros de altura): el ascensor sube a 36 km/h hasta el mirador *Free Sky 116*, desde donde se contempla una panorámica de ciencia ficción sobre los rascacielos de cristal de Shenzhen y los humedales fronterizos con los Nuevos Territorios de Hong Kong. Cena cantonesa moderna en el centro comercial futurista de Coco Park.",
+          "evening": "17:30 Ascenso al rascacielos *Ping An Finance Centre* (599 m): el ascensor sube a 36 km/h hasta el mirador *Free Sky 116* con vistas de ciencia ficción sobre Shenzhen y Hong Kong. Al bajar en Futian, parada imprescindible y gratuita (sin desvío) en la futurista *Estación Gangxia North ('El Ojo de Shenzhen')* para fotografiar su monumental cúpula orgánica de cristal y acero, paseo por el centro cívico/exterior del museo MOCAPE (y show nocturno de luces en Futian si coincide en viernes/sábado). Cena cantonesa moderna en *Coco Park* (o, si buscáis neones y comida callejera nocturna tradicional, escapada en metro a *Dongmen Old Street* en Luohu).",
           "hotel": "Andaz Shenzhen Bay / The Langham Shenzhen (2 habitaciones ejecutivas con vistas panorámicas a la bahía de Nanshan, tecnología domótica inteligente y piscina infinita). Nanshan District, Shenzhen.",
           "gastro": "*Dim Sum cantonés de autor* en *Lei Garden* o cazuela de mariscos al vapor en mesa robotizada en Nanshan.",
           "links": "Huaqiangbei Electronics Market: https://www.szhqe.com | Ping An Finance Centre: http://www.pafc.cn",
@@ -2450,13 +2499,13 @@
         {
           "num": "Día 19",
           "title": "Shenzhen Tecnológico: Flagship Mundial de DJI, Taxis Autónomos y Vuelo a Shanghái",
-          "transp": "Desplazamientos urbanos probando taxis autónomos sin conductor (Robotaxis de Baidu Apollo Go / AutoX solicitados vía app móvil) en Nanshan. A las 16:30, traslado al Aeropuerto Internacional de Shenzhen Bao'an (SZX). Vuelo regular doméstico Shenzhen -> Shanghái Hongqiao (SHA) con China Southern / Air China (2h15'). Traslado al Bund.",
+          "transp": "Desplazamientos urbanos probando taxis autónomos sin conductor (Robotaxis de Baidu Apollo Go / Pony.ai en Nanshan/Qianhai; tarifas muy baratas de pocos yuanes —requieren mini-programa en WeChat/Alipay, no son gratuitos de forma universal—). A las 14:45, traslado hacia Bao'an para parada estratégica camino al Aeropuerto Internacional de Shenzhen Bao'an (SZX). Vuelo doméstico Shenzhen -> Shanghái Hongqiao (SHA) con China Southern / Air China (2h15'). Traslado al Bund.",
           "morning": "08:30 Visita a la espectacular Flagship Store Mundial de *DJI* en OCT Harbour / Nanshan (la sede central de la empresa de drones más avanzada del mundo): un edificio de arquitectura biomórfica con jaulas interiores de prueba de vuelo, simuladores de pilotaje de drones FPV con gafas de realidad virtual, robots educativos de batalla *RoboMaster* y estabilizadores cinematográficos de última generación.",
-          "afternoon": "11:30 Recorrido por el *Shenzhen Talent Park* en la bahía de Nanshan: presenciar en directo el funcionamiento pionero de los puntos de entrega de comida automatizados con drones de Meituan (drones de reparto que descienden en quioscos inteligentes de recogida en los jardines del parque) y los barrenderos robóticos autónomos. Almuerzo rápido en la zona tecnológica de Houhai frente a las torres de Tencent y ByteDance.",
-          "evening": "15:30 Traslado al vanguardista Aeropuerto de Shenzhen Bao'an (famoso por su terminal futurista diseñada por Massimiliano Fuksas inspirada en una manta raya gigante). Vuelo hacia Shanghái. Llegada a las 19:30. Check-in en el hotel y primer paseo nocturno por *The Bund* contemplando el alucinante skyline de rascacielos iluminados de Pudong reflejados en el río Huangpu.",
+          "afternoon": "11:30 Recorrido por el *Shenzhen Talent Park* en la bahía de Nanshan para ver en directo las entregas automatizadas de comida con drones de Meituan y barrenderos robóticos. Almuerzo en *MixC World (Nanshan)* y entrada gratuita a *HAUS NOWHERE*, el espacio conceptual experimental con esculturas animatrónicas hiperrealistas gigantes. 14:45 Rumbo al aeropuerto (en el mismo distrito de Bao'an), parada de 45 minutos en *OH Bay* para visitar la surrealista *Librería Zhongshuge* (su icónica estantería espiral roja de 11 metros y espejos infinitos).",
+          "evening": "16:00 Llegada al vanguardista Aeropuerto de Shenzhen Bao'an (terminal inspirada en una manta raya gigante diseñada por Massimiliano Fuksas). Vuelo hacia Shanghái. Llegada a las 19:30, check-in y primer paseo nocturno por *The Bund* contemplando el skyline iluminado de Pudong reflejado en el río Huangpu.",
           "hotel": "The Radisson Collection Hyland Shanghai / The Les Suites Orient Bund Shanghai (2 habitaciones ejecutivas con vistas al Bund o Nanjing Road). East Nanjing Road, Shanghái.",
           "gastro": "*Hongshao Rou* tradicional (panceta de cerdo confitada glaseada con salsa de soja oscura, vino Shaoxing y azúcar de roca) en Shanghái.",
-          "links": "DJI Flagship Store: https://www.dji.com | Shenzhen Airport: https://www.szairport.com",
+          "links": "DJI Flagship Store: https://www.dji.com | HAUS NOWHERE: https://www.gentlemonster.com | Shenzhen Airport: https://www.szairport.com",
           "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/DJI_Headquarters_Tower.jpg/960px-DJI_Headquarters_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "tags": [
             "Gran Traslado",
@@ -2553,6 +2602,28 @@
               "desc": "Terminal moderna del Aeropuerto Internacional de Shanghái Pudong"
             }
           ]
+        }
+      ],
+      "practical_notes": [
+        {
+          "icon": "⚖️",
+          "title": "Decisión Pendiente (Día 3): Gran Muralla",
+          "text": "Queda abierta la elección entre Jinshanling (trekking salvaje de 4h sin multitudes, a 2h30' de Pekín) o Mutianyu (a 1h30', con teleférico y bajada en tobogán alpino, ideal para ahorrar piernas). Badaling queda descartada por masificación."
+        },
+        {
+          "icon": "🚪",
+          "title": "Puertas Clave en Pekín (Días 2 y 4)",
+          "text": "Ciudad Prohibida: sentido único obligatorio Sur → Norte (entrada por Wumen, salida hacia Jingshan; imposible entrar desde Jingshan). Templo del Cielo: Sur → Norte en taxi o Puerta Este en Metro L5. Palacio de Verano: ruta lineal Puerta Este → Colina Longevidad → Puerta Norte (cerrados los lunes los interiores)."
+        },
+        {
+          "icon": "🛂",
+          "title": "Reservas UNESCO y Trenes (Agosto)",
+          "text": "Ciudad Prohibida (sale 7 días antes a las 20:00 hora local), Guerreros de Terracota, Zhangjiajie, Tianmen y los trenes bala Fuxing (salen 15 días antes) requieren reserva anticipada vinculada al pasaporte."
+        },
+        {
+          "icon": "📱",
+          "title": "Pagos, eSIM y Conectividad",
+          "text": "Imprescindible vincular Visa/Mastercard en Alipay y WeChat Pay antes de viajar (el efectivo apenas se usa). Para saltar bloqueos (Google, WhatsApp), usar eSIM internacional (Holafly/Airalo) y llevar instalada LetsVPN o Astrill para el WiFi de hoteles."
         }
       ]
     }

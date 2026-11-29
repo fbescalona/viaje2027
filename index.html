@@ -35,17 +35,17 @@
   <!-- Destination Tabs Navigation -->
   <nav class="tabs-navigation-wrapper">
     <div class="tabs-navigation">
-      <button class="tab-btn active" data-tab="filipinas">
-        <span class="flag">🇵🇭</span>
-        <span>Filipinas: Arrozales & Paraísos Kársticos</span>
+      <button class="tab-btn active" data-tab="china">
+        <span class="flag">🇨🇳</span>
+        <span>China: Imperio Milenario, Avatar & Shenzhen</span>
       </button>
       <button class="tab-btn" data-tab="colombia">
         <span class="flag">🇨🇴</span>
         <span>Colombia: De los Andes al Caribe Salvaje</span>
       </button>
-      <button class="tab-btn" data-tab="china">
-        <span class="flag">🇨🇳</span>
-        <span>China: Imperio Milenario & Montañas Avatar</span>
+      <button class="tab-btn" data-tab="filipinas">
+        <span class="flag">🇵🇭</span>
+        <span>Filipinas: Arrozales & Paraísos Kársticos</span>
       </button>
     </div>
   </nav>
@@ -100,25 +100,25 @@
             <td><strong>Patrimonio Cultural</strong></td>
             <td>Intramuros colonial, ritos Sagada, Vigan UNESCO</td>
             <td>Museo Oro Bogotá, Comuna 13, Cartagena, Palenque</td>
-            <td>Ciudad Prohibida, Gran Muralla, Guerreros Xi'an</td>
+            <td>Ciudad Prohibida, Muralla (Jinshanling o Mutianyu), Guerreros Xi'an</td>
           </tr>
           <tr>
             <td><strong>Transporte Característico</strong></td>
             <td>Bus nocturno ejecutivo, fast ferrys, bancas privadas</td>
             <td>Jeeps Willys clásicos, van privada, lanchas rápidas</td>
-            <td>Trenes bala Fuxing a 350 km/h, Maglev a 431 km/h</td>
+            <td>Trenes bala Fuxing a 350 km/h, Maglev 431 km/h, Shenzhen</td>
           </tr>
           <tr>
             <td><strong>Gastronomía Ineludible</strong></td>
             <td>Lechón de Cebú, Kinilaw, street food Binondo</td>
             <td>Ajiaco, Bandeja Paisa, café finca, frutas exóticas</td>
-            <td>Pato Pekinés, Sichuan Hotpot, fideos Biang Biang</td>
+            <td>Pato Pekinés, Sichuan Hotpot, Dim Sum Shenzhen, Xiaolongbao</td>
           </tr>
           <tr>
             <td><strong>Presupuesto Aprox. (p.p.)</strong></td>
             <td>~2.760€ - 3.210€ (todo incluido)</td>
             <td>~2.780€ - 3.280€ (todo incluido)</td>
-            <td>~3.110€ - 3.680€ (confort familiar activo, 2 hab.)<br><small style='color:#64748b; font-size:0.8rem;'>Ref. suelo mochilero extremo: ~1.934€</small></td>
+            <td>~3.170€ - 3.770€ (confort familiar activo, 2 hab.)<br><small style='color:#64748b; font-size:0.8rem;'>Ref. suelo mochilero extremo: ~1.934€</small></td>
           </tr>
           <tr>
             <td><strong>Descarga Documento</strong></td>
@@ -130,6 +130,19 @@
       </table>
     </div>
   </div>
+
+  <!-- Photo Lightbox Modal -->
+  <div id="photo-lightbox" class="lightbox-overlay" aria-hidden="true">
+    <button id="lightbox-close" class="lightbox-close" title="Cerrar (Esc)">✕</button>
+    <button id="lightbox-prev" class="lightbox-nav prev" title="Anterior (←)">‹</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+    <button id="lightbox-next" class="lightbox-nav next" title="Siguiente (→)">›</button>
+  </div>
+
+  <button id="btn-scroll-top" class="btn-scroll-top" title="Subir arriba">↑</button>
 
   <script src="app.js"></script>
 </body>

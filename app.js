@@ -1,6 +1,3 @@
-// Expediciones Antigravity - Interactive Web App
-// Embedded Complete Trips Data (3 weeks per country, 3 real photos per day, Interactive Maps)
-
 const TRIPS_DATA = {
   "trips": [
     {
@@ -62,22 +59,26 @@ const TRIPS_DATA = {
         {
           "name": "Lechón de Cebú",
           "desc": "Cerdo entero asado a la brasa aromatizado con citronela, ajo y laurel.",
-          "tag": "Plato Nacional"
+          "tag": "Plato Nacional",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lechon_Cebu_%28whole%29_in_MCIA%2C_Cebu.jpg/960px-Lechon_Cebu_%28whole%29_in_MCIA%2C_Cebu.jpg"
         },
         {
           "name": "Kinilaw de Atún",
           "desc": "Ceviche filipino macerado en vinagre de coco, lima calamansi y jengibre.",
-          "tag": "Costero"
+          "tag": "Costero",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Kinilaw_%28Philippine_raw_fish_in_citrus_juices_and_vinegar%29.jpg/960px-Kinilaw_%28Philippine_raw_fish_in_citrus_juices_and_vinegar%29.jpg"
         },
         {
           "name": "Chicken Adobo",
           "desc": "Pollo cocinado a fuego lento con soja, vinagre negro, ajo y pimienta en grano.",
-          "tag": "Tradicional"
+          "tag": "Tradicional",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chicken_adobo.jpg/960px-Chicken_adobo.jpg"
         },
         {
           "name": "Halo-Halo Supremo",
           "desc": "Postre de hielo raspado con ube, leche evaporada, jalea de coco y flan.",
-          "tag": "Dulce"
+          "tag": "Dulce",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Halo-Halo.jpg/960px-Halo-Halo.jpg"
         }
       ],
       "highlights": [
@@ -913,22 +914,26 @@ const TRIPS_DATA = {
         {
           "name": "Ajiaco Santafereño",
           "desc": "Sopa tradicional de tres papas andinas con pollo, alcaparras y crema de leche.",
-          "tag": "Bogotá"
+          "tag": "Bogotá",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Ajiaco%2C_El_Colonial%2C_Nemoc%C3%B3n%2C_Colombia.jpg/960px-Ajiaco%2C_El_Colonial%2C_Nemoc%C3%B3n%2C_Colombia.jpg"
         },
         {
           "name": "Bandeja Paisa Completa",
           "desc": "Frijoles, chicharrón crujiente, carne molida, plátano maduro, arepa y aguacate.",
-          "tag": "Antioquia"
+          "tag": "Antioquia",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Bandeja_paisa_antioque%C3%B1a%2C_Colombia.jpg/960px-Bandeja_paisa_antioque%C3%B1a%2C_Colombia.jpg"
         },
         {
           "name": "Cazuela de Mariscos",
           "desc": "Guiso cremoso de langostinos, calamares y pescado fresco con leche de coco.",
-          "tag": "Caribe"
+          "tag": "Caribe",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Cazuela_de_mariscos.jpg/960px-Cazuela_de_mariscos.jpg"
         },
         {
           "name": "Frutas Exóticas de Mercado",
           "desc": "Degustación de lulo, maracuyá, granadilla, feijoa, uchuva y guanábana.",
-          "tag": "Sensorial"
+          "tag": "Sensorial",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Market_in_Bogot%C3%A1.jpg/960px-Market_in_Bogot%C3%A1.jpg"
         }
       ],
       "highlights": [
@@ -1727,13 +1732,13 @@ const TRIPS_DATA = {
         "best_season": "Septiembre a Noviembre / Abril a Junio",
         "budget_note": "Expedición Familiar Confort: ~3.170€ - 3.770€ p.p. (Ref. suelo mochilero extremo: ~1.934€)"
       },
-      "dna_match": "Adaptado con vuestra pasión declarada por la tecnología: enlazamos las cumbres históricas de China (Ciudad Prohibida, Gran Muralla de Jinshanling, 8.000 Guerreros de Xi'an) y sus paisajes de leyenda (trekking de 2 días en el cañón del Salto del Tigre, pilares flotantes de Avatar en Zhangjiajie y balsa en Yangshuo) con una inmersión futurista en Shenzhen, la capital mundial del hardware y la robótica. En apenas 3 horas de tren bala directo desde Yangshuo llegaréis a Huaqiangbei (el mayor mercado de electrónica del mundo), la sede mundial de drones DJI con jaulas de vuelo, el mirador del rascacielos Ping An (599m), taxis autónomos sin conductor y entrega de comida con drones.",
+      "dna_match": "Adaptado con vuestra pasión declarada por la tecnología: enlazamos las cumbres históricas de China (Ciudad Prohibida, Gran Muralla a elegir entre Jinshanling o Mutianyu, 8.000 Guerreros de Xi'an) y sus paisajes de leyenda (trekking de 2 días en el cañón del Salto del Tigre, pilares flotantes de Avatar en Zhangjiajie y balsa en Yangshuo) con una inmersión futurista en Shenzhen, la capital mundial del hardware y la robótica. En apenas 3 horas de tren bala directo desde Yangshuo llegaréis a Huaqiangbei (el mayor mercado de electrónica del mundo), la estación Gangxia North, HAUS NOWHERE, la sede mundial de drones DJI con jaulas de vuelo, el mirador del rascacielos Ping An (599m), la librería Zhongshuge en OH Bay, taxis autónomos y entrega de comida con drones.",
       "gallery": [
         {
-          "title": "Gran Muralla de Jinshanling",
+          "title": "Gran Muralla: Jinshanling o Mutianyu",
           "location": "Hebei / Pekín",
           "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/20090529_Great_Wall_8185.jpg/1280px-20090529_Great_Wall_8185.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "desc": "Tramo semi-salvaje y fotogénico que serpentea por las crestas sin aglomeraciones."
+          "desc": "Decisión abierta para el Día 3: trekking salvaje y fotogénico sin aglomeraciones (Jinshanling) o acceso cómodo con teleférico y bajada en tobogán alpino (Mutianyu)."
         },
         {
           "title": "Montañas de Avatar (Zhangjiajie)",
@@ -1770,27 +1775,31 @@ const TRIPS_DATA = {
         {
           "name": "Pato Laqueado Pekinés",
           "desc": "Piel dorada ultra crujiente servida en finas crepes al vapor con salsa dulce de judía.",
-          "tag": "Pekín"
+          "tag": "Pekín",
+          "img": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Quanjude_roastduck.JPG"
         },
         {
           "name": "Dim Sum Cantonés de Autor",
           "desc": "Bocaditos al vapor de marisco y cerdo servidos en mesas inteligentes en Shenzhen.",
-          "tag": "Shenzhen"
+          "tag": "Shenzhen",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Chinese_Dim_Sum_Siu_Maai_60401.jpg/960px-Chinese_Dim_Sum_Siu_Maai_60401.jpg"
         },
         {
           "name": "Sichuan Hotpot Volcánico",
           "desc": "Caldero con caldo aromatizado con decenas de chiles y pimienta entumecedora de Sichuan.",
-          "tag": "Chengdu"
+          "tag": "Chengdu",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Chengdu_Hot_Pot_Yuanyangguo_style_2019.jpg/960px-Chengdu_Hot_Pot_Yuanyangguo_style_2019.jpg"
         },
         {
           "name": "Xiaolongbao al Vapor",
           "desc": "Bocaditos de masa finísima rellenos de carne picada y caldo hirviendo de jamón curado.",
-          "tag": "Shanghái"
+          "tag": "Shanghái",
+          "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Crab_xiaolongbao_in_shanghai.jpg/960px-Crab_xiaolongbao_in_shanghai.jpg"
         }
       ],
       "highlights": [
         "Inmersión en los misterios imperiales de la Ciudad Prohibida y el Templo del Cielo en Pekín",
-        "Gran Trekking panorámico de 4 horas por la sección salvaje de la Gran Muralla en Jinshanling",
+        "Gran Muralla China a elegir: Trekking panorámico salvaje en Jinshanling (4h) o confort en Mutianyu con teleférico y tobogán alpino",
         "Viaje a 350 km/h en tren bala Fuxing hasta la cuna de la Ruta de la Seda en Xi'an",
         "Frente a frente con los 8.000 Guerreros de Terracota del Emperador Qin (UNESCO)",
         "Recorrido completo en bicicleta sobre los 14 km de la colosal Muralla Antigua de Xi'an",
@@ -1799,7 +1808,7 @@ const TRIPS_DATA = {
         "Subida vertiginosa en el Ascensor Bailong de 326m y pilares flotantes de Avatar en Zhangjiajie",
         "Cruce del puente colgante de cristal y descenso de 999 escalones en Tianmen",
         "Crucero por el Río Li y balsas tradicionales de bambú por el río Yulong en Yangshuo",
-        "Shenzhen: peregrinaje tecnológico a Huaqiangbei (la meca del hardware) y mirador Ping An (599m)",
+        "Shenzhen: peregrinaje tecnológico a Huaqiangbei, estación Gangxia North, HAUS NOWHERE, Ping An (599m) y librería Zhongshuge",
         "Sede mundial de drones DJI con jaulas de vuelo y entrega de comida con drones en parques",
         "Shanghái de vanguardia y traslado al aeropuerto en el tren de levitación magnética Maglev a 431 km/h"
       ],
@@ -1844,9 +1853,9 @@ const TRIPS_DATA = {
           "num": "Día 2",
           "title": "Pekín Imperial: Ciudad Prohibida (UNESCO), Parque Jingshan y Templo del Cielo",
           "transp": "Desplazamientos integrados en el moderno metro de Pekín y caminata guiada.",
-          "morning": "07:30 Entrada por la imponente Plaza de Tiananmen (la plaza pública más grande del mundo) bajo el icónico retrato de Mao. Acceso a la colosal *Ciudad Prohibida* (Palacio Imperial de las dinastías Ming y Qing, declarado Patrimonio de la Humanidad por la UNESCO): visita exhaustiva de 4 horas recorriendo el eje ceremonial central (Puerta del Mediodía, Salón de la Suprema Armonía, Salón de la Armonía Media y Salón de la Armonía Preservada), así como los patios privados de las concubinas, el Jardín Imperial y la Galería de los Tesoros con los sellos de jade imperiales.",
-          "afternoon": "12:00 Salida por la Puerta Norte y subida a la Colina del Carbón en el *Parque Jingshan*: la atalaya más elevada del centro histórico, desde donde se contempla la vista panorámica más espectacular y conmovedora sobre el océano infinito de tejados de teja amarilla dorada de la Ciudad Prohibida. Almuerzo tradicional en *Deyuan Roast Duck* o fideos de pasta de soja frita (*Zhajiangmian*).",
-          "evening": "14:30 Visita al *Templo del Cielo* (Tiantan): obra maestra absoluta de la arquitectura ritual Ming, donde los emperadores oraban dos veces al año por las cosechas. Recorrido por el Salón de Oración por las Buenas Cosechas (erigido enteramente en madera policromada sin un solo clavo), la Bóveda Imperial del Cielo y la Piedra del Triple Eco. Paseo por los jardines del parque observando a los jubilados locales practicando tai chi, caligrafía con agua en el suelo y danzas tradicionales. Cena ligera en los hutongs.",
+          "morning": "07:30 Acceso temprano hacia la imponente *Ciudad Prohibida* (Palacio Imperial de las dinastías Ming y Qing, UNESCO). ⚠️ *Regla oficial obligatoria:* el recinto es estrictamente *unidireccional de Sur a Norte* (no se puede entrar desde Jingshan). Para evitar la cola masiva de control de la Plaza de Tiananmen si no queréis entrar a la plaza, podéis rodear por los accesos laterales (ej. Donghuamen) hasta la entrada sur oficial en la *Puerta Meridiana (Wumen)*. Visita exhaustiva de 4 horas recorriendo el eje ceremonial central (Salón de la Suprema Armonía, Armonía Media y Armonía Preservada), los patios privados, el Jardín Imperial y la Galería de los Tesoros.",
+          "afternoon": "12:00 Salida obligatoria por la Puerta Norte (*Shenwumen*) y cruce peatonal directo hacia la Colina del Carbón en el *Parque Jingshan*: la atalaya más elevada del centro histórico, desde donde se contempla la vista panorámica más espectacular sobre el océano infinito de tejados dorados de la Ciudad Prohibida. Almuerzo tradicional en *Siji Minfu* o *Deyuan Roast Duck* / fideos *Zhajiangmian*.",
+          "evening": "14:30 Visita al *Templo del Cielo* (Tiantan): obra maestra ritual Ming donde los emperadores oraban por las cosechas. 🧭 *Truco de Puertas:* si llegáis en taxi/Didi, *entrad por la Puerta Sur y salid por la Puerta Norte* para seguir el eje ceremonial imperial esquivando las masas de autobuses turísticos de la Puerta Este (si venís en Metro Línea 5, la Puerta Este *Tiantandongmen* es la más directa y animada). Imprescindible sacar el *Ticket Combinado* para entrar al Salón de Oración por las Buenas Cosechas (construido en madera sin un solo clavo), la Bóveda Imperial y la Piedra del Triple Eco *(nota: los pabellones interiores cierran los lunes)*. Cena ligera en los hutongs.",
           "hotel": "The Orchid Hotel Beijing (segunda noche en Pekín).",
           "gastro": "*Zhajiangmian* (fideos gruesos frescos con salsa densa de cerdo y soja fermentada con brotes de soja y rábano crujiente).",
           "links": "Ciudad Prohibida Oficial: https://www.dpm.org.cn | Templo del Cielo: https://whc.unesco.org/en/list/881/",
@@ -1877,14 +1886,14 @@ const TRIPS_DATA = {
         },
         {
           "num": "Día 3",
-          "title": "La Gran Muralla Salvaje: Gran Trekking Panorámico de Jinshanling a Simatai",
-          "transp": "Vehículo privado con conductor exclusivo desde Pekín hacia el noreste, adentrándose en las montañas de Hebei hasta la sección de Jinshanling (140 km, 2h30' por trayecto).",
-          "morning": "06:30 Salida muy temprana de Pekín para llegar a primera hora a la sección de *Jinshanling*: a diferencia del tramo excesivamente turístico y abarrotado de Badaling, Jinshanling ofrece el equilibrio perfecto entre torres de vigilancia de ladrillo y granito magníficamente conservadas y tramos semi-salvajes cubiertos de vegetación, serpentando sobre las afiladas crestas de montañas agrestes sin aglomeraciones.",
-          "afternoon": "09:30 Gran Trekking por la Gran Muralla (4 horas de caminata, 7 km de longitud, continuos subibajas de escalones empinados): paso por la Torre Zhuanduokou, la Torre General, la Torre de los Cinco Ojos y la Torre de la Pequeña Flor de Loto. Cada recodo ofrece perspectivas visuales de vértigo sobre la muralla perdiéndose en el horizonte brumoso. Sesión de picnic ligero sobre las losas de piedra centenarias de una de las torres de vigilancia.",
-          "evening": "14:30 Descenso en teleférico o por sendero rural. Almuerzo montañés campesino en una aldea al pie de la muralla (verduras silvestres salteadas, huevos de corral y tofu a la cazuela). Regreso a Pekín a media tarde. A las 19:30, asistencia opcional al asombroso espectáculo de acrobacias tradicionales en el *Chaoyang Theatre* (equilibristas, contorsionistas y la jaula con 8 motoristas girando a toda velocidad).",
+          "title": "Gran Muralla China: Decisión Abierta entre Jinshanling (Salvaje) o Mutianyu (Tobogán)",
+          "transp": "Vehículo privado con conductor exclusivo desde Pekín (descartamos Badaling por masificada). Trayecto según opción elegida: Opción A hacia Jinshanling (140 km al noreste, ~2h30' por trayecto) o Opción B hacia Mutianyu (75 km, ~1h30' por trayecto).",
+          "morning": "Excursión privada de día completo a la Gran Muralla (descartamos Badaling por masificada). Dejamos abierta la elección entre estos dos sectores excelentes según lo que nos apetezca priorizar:",
+          "afternoon": "13:30 Fin de la ruta elegida (descenso en teleférico/sendero en Jinshanling o en el tobogán alpino en Mutianyu). Almuerzo montañés campesino en una aldea local al pie de la muralla (verduras silvestres salteadas, trucha a la brasa o huevos de corral y tofu a la cazuela).",
+          "evening": "Regreso en vehículo privado a Pekín a media tarde (llegada más temprana si se elige Mutianyu, ideal para descansar o pasear por Wangfujing). A las 19:30, asistencia opcional al asombroso espectáculo de acrobacias tradicionales en el *Chaoyang Theatre*.",
           "hotel": "The Orchid Hotel Beijing (tercera noche en Pekín).",
           "gastro": "Platos caseros de montaña en la base de la muralla: berenjena caramelizada con ajo y jengibre (*Yuxiang Qiezi*) y albóndigas de cordero.",
-          "links": "Gran Muralla Jinshanling: http://www.jinshanlinggreatwall.com | Chaoyang Theatre: https://www.chaoyangtheatre.com",
+          "links": "Jinshanling: http://www.jinshanlinggreatwall.com | Mutianyu: https://www.mutianyugreatwall.com | Chaoyang Theatre: https://www.chaoyangtheatre.com",
           "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/20090529_Great_Wall_8125.jpg/960px-20090529_Great_Wall_8125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "tags": [
             "Naturaleza & Aventura"
@@ -1908,13 +1917,50 @@ const TRIPS_DATA = {
               "name": "Destreza milenaria y equilibrios en el célebre espectáculo de acrobacias de Pekín",
               "desc": "Destreza milenaria y equilibrios en el célebre espectáculo de acrobacias de Pekín"
             }
-          ]
+          ],
+          "decision": {
+            "title": "⚖️ Comparativa Decisión Abierta: ¿Jinshanling o Mutianyu?",
+            "options": [
+              {
+                "badge": "OPCIÓN A · TREKKING ÉPICO",
+                "theme": "green",
+                "name": "Jinshanling a Simatai (Semi-Salvaje)",
+                "meta": "📍 140 km (2h30' i/v) · 🚶 4h / 7 km · 🔥 Exigencia Alta",
+                "desc": "Salida temprana (06:30) para caminar por torres Ming conservadas y tramos salvajes sin restaurar (Torre Zhuanduokou, Torre General y Torre de los Cinco Ojos).",
+                "pros": [
+                  "Casi sin turistas ni aglomeraciones",
+                  "Máxima autenticidad y paisajes agrestes de vértigo",
+                  "Fotografía espectacular serpenteando crestas montañosas"
+                ],
+                "cons": [
+                  "5 horas totales de carretera (2h30' ida + 2h30' vuelta)",
+                  "Escalinatas muy empinadas e irregulares; menos servicios"
+                ]
+              },
+              {
+                "badge": "OPCIÓN B · CONFORT & TOBOGÁN",
+                "theme": "blue",
+                "name": "Mutianyu (Teleférico + Tobogán)",
+                "meta": "📍 75 km (1h30' i/v) · 🚡 2h30-3h · ⚡ Exigencia Media",
+                "desc": "Salida cómoda (07:30), subida en teleférico o telesilla hasta las torres 6–14, paseo rodeado de bosques hasta la Torre 20 y bajada en tobogán metálico alpino (1.580 m).",
+                "pros": [
+                  "A solo 1h30' de Pekín (ahorramos 2h de trayecto)",
+                  "Menos desgaste físico antes de los trekkings de Yunnan",
+                  "Descenso súper divertido en el tobogán alpino"
+                ],
+                "cons": [
+                  "Tramo totalmente restaurado (menos sensación de ruina salvaje)",
+                  "Más afluencia turística que Jinshanling (muy por debajo de Badaling)"
+                ]
+              }
+            ]
+          }
         },
         {
           "num": "Día 4",
           "title": "Palacio de Verano, Templo de los Lamas y Tren de Alta Velocidad Fuxing a Xi'an",
           "transp": "Visitas matinales en metro/van. A las 15:30, traslado a la estación Beijing West (Beijingxi). Embarque en el Tren de Alta Velocidad Fuxing G-Train (velocidad de crucero 350 km/h, trayecto de 1.200 km en solo 4h20' de confort absoluto). Llegada a la estación Xi'an North (Xi'anbei) a las 20:30. Traslado privado al hotel.",
-          "morning": "08:00 Visita matinal al *Palacio de Verano* (Yiheyuan): el gigantesco refugio estival de la corte imperial. Paseo por el Gran Corredor (galería de madera lacada de 728 metros decorada con más de 14.000 pinturas tradicionales), el curioso Barco de Mármol de la emperatriz Cixi y paseo en barca tradicional de dragón cruzando las aguas del Lago Kunming.",
+          "morning": "08:00 Visita matinal al *Palacio de Verano* (Yiheyuan): el gigantesco refugio estival imperial de casi 300 hectáreas. 🧭 *Ruta lineal recomendada (Este → Norte):* entrar por la *Puerta del Palacio Este (East Palace Gate, Metro Xiyuan)* para ver primero el área palaciega formal, recorrer el *Gran Corredor* (galería lacada de 728 m con más de 14.000 pinturas), subir la *Colina de la Longevidad* hasta la Torre del Incienso Budista y el Barco de Mármol, descender por la tranquila cara norte (Calle Suzhou) y *salir por la Puerta Norte (Beigongmen, Metro Línea 4)*, evitando volver sobre vuestros pasos. *(Nota: sacar el Ticket Combinado y evitar lunes, cuando cierran los edificios interiores)*.",
           "afternoon": "11:30 Visita al *Templo de los Lamas* (Yonghegong): el monasterio budista tibetano más grandioso fuera del Tíbet, con sus patios impregnados del aroma a incienso de sándalo y el gigantesco Buda Maitreya de 18 metros tallado en un solo tronco de sándalo blanco (récord Guinness). Almuerzo vegetariano budista en el restaurante con estrella Michelin *King's Joy* o en un restaurante local cercano.",
           "evening": "15:00 Recogida del equipaje en el hotel y traslado a la estación de ferrocarril de Pekín Oeste. Experiencia fascinante a bordo de los trenes Fuxing de última generación: silencio total, asientos reclinables, enchufes y wifi mientras el tren surca la Gran Llanura del Norte de China a 350 km/h. Llegada a Xi'an, la legendaria Chang'an, capital de 13 dinastías imperiales y punto de partida de la Ruta de la Seda. Check-in y primer paseo nocturno frente a las murallas iluminadas.",
           "hotel": "Grand Noble Hotel Xi'an / Mercure Xian Downtown (2 habitaciones ejecutivas en excelente ubicación céntrica dentro del recinto amurallado, cerca de la Torre de la Campana). Dongdajie, Xi'an.",
@@ -2205,7 +2251,7 @@ const TRIPS_DATA = {
           "transp": "Traslado local privado hacia el valle de Wulingyuan. Día de ritmo más relajado para recuperar fuerzas del trekking alpino.",
           "morning": "09:30 Desayuno buffet relajado en el hotel. Paseo tranquilo por el pintoresco arroyo Xibu (Xibu Street): una recreación peatonal de aldea tradicional de la minoría Tujia, con canales de agua, norias de madera, talleres de dulces tradicionales de azúcar estirado a mano y tiendas de artesanía de plata.",
           "afternoon": "13:00 Almuerzo degustando la gastronomía de Hunan (célebre por sus sabores aromáticos especiados). Tarde dedicada a un masaje tradicional chino de reflexología podal y espalda en el spa del hotel para dejar las piernas en perfectas condiciones antes de afrontar los días de exploración en los parques geológicos.",
-          "evening": "Paseo al atardecer contemplando las primeras siluetas de las colosales torres de arenisca que custodian la entrada al valle de Wulingyuan. Cena en un restaurante típico Tujia con espectáculo de cantos polifónicos de montaña.",
+          "evening": "Paseo al atardecer contemplando las primeras siluetas de las colosales torres de arenisca que custodian la entrada al valle de Wulingyuan. Cena en un restaurante típico Tujia con cantos polifónicos. 💡 *Extra opcional si queda energía:* tomar el tren bala directo desde Zhangjiajie West hasta *Furong Town* (35–50 min) para cenar viendo sus casas colgantes iluminadas sobre la cascada nocturna y regresar esa misma noche.",
           "hotel": "Pullman Zhangjiajie Hotel (segunda noche en Wulingyuan).",
           "gastro": "*Sanxiaguo de Zhangjiajie* (plato tradicional Tujia servido en cazuela caliente con panceta de cerdo estofada, intestino crujiente, setas y verduras de raíz).",
           "links": "Parque Nacional Wulingyuan UNESCO: https://whc.unesco.org/en/list/640/",
@@ -2384,7 +2430,7 @@ const TRIPS_DATA = {
           "title": "Yangshuo Rural: Balsas de Bambú en el Río Yulong, Moon Hill y Luz de Sanjie Liu",
           "transp": "Balsas tradicionales de bambú artesanales para 2 personas impulsadas con pértiga por barquero local. Bicicletas y furgoneta privada.",
           "morning": "07:30 Navegación tradicional en *Balsas de Bambú por el Río Yulong*: a diferencia de los grandes barcos del río Li, aquí solo se navega en pequeñas balsas de bambú artesanales sin motor impulsadas manualmente con una pértiga por un remero campesino. Durante 1h30' se deslizan en absoluto silencio por aguas cristalinas, sorteando pequeños azudes o diques de piedra donde la balsa desciende provocando una divertida salpicadura de agua fresca.",
-          "afternoon": "10:30 Ruta en bicicleta hacia la *Colina de la Luna* (Moon Hill): ascenso a pie de 800 escalones de piedra a la sombra del bosque de bambú hasta alcanzar el gigantesco arco de roca natural circular que corona la montaña semejando una luna llena. Las vistas de 360° sobre el océano de pináculos kársticos de Yangshuo son inolvidables. Almuerzo campestre en la aldea de Moon Hill. (💡 *Plan B por Lluvia / Alternativa Arqueológica de Élite:* Si amanece con lluvias torrenciales de agosto en la cuenca fluvial de Leshan, sustituir la visita por el *Museo de Sanxingdui*, a 40 min de Chengdu: uno de los hallazgos arqueológicos más enigmáticos del siglo XX, con las colosales máscaras de bronce de ojos desorbitados y árboles de la vida de hace más de 3.000 años de la civilización Shu).",
+          "afternoon": "10:30 Ruta en bicicleta hacia la *Colina de la Luna* (Moon Hill): ascenso a pie de 800 escalones de piedra a la sombra del bosque de bambú hasta alcanzar el gigantesco arco de roca natural circular que corona la montaña semejando una luna llena. Las vistas de 360° sobre el océano de pináculos kársticos de Yangshuo son inolvidables. Almuerzo campestre en la aldea de Moon Hill.",
           "evening": "15:00 Tarde libre: opción de clase práctica de cocina cantonesa/guangxi en una granja orgánica o relax en la piscina del resort. A las 19:30, asistencia al colosal espectáculo nocturno al aire libre *Impression Sanjie Liu*: dirigido por el cineasta Zhang Yimou (director de la ceremonia inaugural de los Juegos de Pekín), el escenario natural son las propias aguas del río Li y 12 colinas kársticas iluminadas con potentes focos, con más de 600 campesinos y pescadores locales actuando sobre barcas al ritmo de melodías populares.",
           "hotel": "Yangshuo Mountain Retreat / Alila Sugar House (segunda noche en Yangshuo).",
           "gastro": "Pato con brotes de bambú tierno y rollitos de caracol de río rellenos de carne picada y menta salvaje.",
@@ -2420,7 +2466,7 @@ const TRIPS_DATA = {
           "transp": "Traslado matinal en van desde Yangshuo a la estación de Yangshuo o Guilin (30'-45'). Tren de Alta Velocidad Fuxing G-Train directo Yangshuo/Guilin -> Shenzhen North (Shenzhenbei) en solo 3 horas y 15 minutos (550 km a 300 km/h). Traslado en metro de última generación o taxi autónomo al distrito financiero de Futian / Nanshan.",
           "morning": "08:30 Salida en tren bala directo surcando las provincias de Guangxi y Guangdong rumbo a la capital tecnológica de China: Shenzhen. Llegada al mediodía a la estación Shenzhen North. Check-in en un hotel ultramoderno con domótica integrada y robots asistentes en el vestíbulo.",
           "afternoon": "14:00 Gran Inmersión en *Huaqiangbei (华强北)*: el mayor mercado de electrónica y hardware del planeta, un laberinto cibernético de rascacielos comerciales interconectados (SEG Electronics Market, Huaqiang Electronic World). Aquí late el corazón de la innovación global: plantas enteras dedicadas a microchips, placas base customizadas, sensores IoT, piezas de robótica avanzada, drones de competición DIY, componentes de impresión 3D, gadgets de última hornada antes de llegar a occidente y herramientas de prototipado rápido.",
-          "evening": "17:30 Ascenso al rascacielos *Ping An Finance Centre* (el 4º rascacielos más alto del planeta con 599 metros de altura): el ascensor sube a 36 km/h hasta el mirador *Free Sky 116*, desde donde se contempla una panorámica de ciencia ficción sobre los rascacielos de cristal de Shenzhen y los humedales fronterizos con los Nuevos Territorios de Hong Kong. Cena cantonesa moderna en el centro comercial futurista de Coco Park.",
+          "evening": "17:30 Ascenso al rascacielos *Ping An Finance Centre* (599 m): el ascensor sube a 36 km/h hasta el mirador *Free Sky 116* con vistas de ciencia ficción sobre Shenzhen y Hong Kong. Al bajar en Futian, parada imprescindible y gratuita (sin desvío) en la futurista *Estación Gangxia North ('El Ojo de Shenzhen')* para fotografiar su monumental cúpula orgánica de cristal y acero, paseo por el centro cívico/exterior del museo MOCAPE (y show nocturno de luces en Futian si coincide en viernes/sábado). Cena cantonesa moderna en *Coco Park* (o, si buscáis neones y comida callejera nocturna tradicional, escapada en metro a *Dongmen Old Street* en Luohu).",
           "hotel": "Andaz Shenzhen Bay / The Langham Shenzhen (2 habitaciones ejecutivas con vistas panorámicas a la bahía de Nanshan, tecnología domótica inteligente y piscina infinita). Nanshan District, Shenzhen.",
           "gastro": "*Dim Sum cantonés de autor* en *Lei Garden* o cazuela de mariscos al vapor en mesa robotizada en Nanshan.",
           "links": "Huaqiangbei Electronics Market: https://www.szhqe.com | Ping An Finance Centre: http://www.pafc.cn",
@@ -2453,13 +2499,13 @@ const TRIPS_DATA = {
         {
           "num": "Día 19",
           "title": "Shenzhen Tecnológico: Flagship Mundial de DJI, Taxis Autónomos y Vuelo a Shanghái",
-          "transp": "Desplazamientos urbanos probando taxis autónomos sin conductor (Robotaxis de Baidu Apollo Go / AutoX solicitados vía app móvil) en Nanshan. A las 16:30, traslado al Aeropuerto Internacional de Shenzhen Bao'an (SZX). Vuelo regular doméstico Shenzhen -> Shanghái Hongqiao (SHA) con China Southern / Air China (2h15'). Traslado al Bund.",
+          "transp": "Desplazamientos urbanos probando taxis autónomos sin conductor (Robotaxis de Baidu Apollo Go / Pony.ai en Nanshan/Qianhai; tarifas muy baratas de pocos yuanes —requieren mini-programa en WeChat/Alipay, no son gratuitos de forma universal—). A las 14:45, traslado hacia Bao'an para parada estratégica camino al Aeropuerto Internacional de Shenzhen Bao'an (SZX). Vuelo doméstico Shenzhen -> Shanghái Hongqiao (SHA) con China Southern / Air China (2h15'). Traslado al Bund.",
           "morning": "08:30 Visita a la espectacular Flagship Store Mundial de *DJI* en OCT Harbour / Nanshan (la sede central de la empresa de drones más avanzada del mundo): un edificio de arquitectura biomórfica con jaulas interiores de prueba de vuelo, simuladores de pilotaje de drones FPV con gafas de realidad virtual, robots educativos de batalla *RoboMaster* y estabilizadores cinematográficos de última generación.",
-          "afternoon": "11:30 Recorrido por el *Shenzhen Talent Park* en la bahía de Nanshan: presenciar en directo el funcionamiento pionero de los puntos de entrega de comida automatizados con drones de Meituan (drones de reparto que descienden en quioscos inteligentes de recogida en los jardines del parque) y los barrenderos robóticos autónomos. Almuerzo rápido en la zona tecnológica de Houhai frente a las torres de Tencent y ByteDance.",
-          "evening": "15:30 Traslado al vanguardista Aeropuerto de Shenzhen Bao'an (famoso por su terminal futurista diseñada por Massimiliano Fuksas inspirada en una manta raya gigante). Vuelo hacia Shanghái. Llegada a las 19:30. Check-in en el hotel y primer paseo nocturno por *The Bund* contemplando el alucinante skyline de rascacielos iluminados de Pudong reflejados en el río Huangpu.",
+          "afternoon": "11:30 Recorrido por el *Shenzhen Talent Park* en la bahía de Nanshan para ver en directo las entregas automatizadas de comida con drones de Meituan y barrenderos robóticos. Almuerzo en *MixC World (Nanshan)* y entrada gratuita a *HAUS NOWHERE*, el espacio conceptual experimental con esculturas animatrónicas hiperrealistas gigantes. 14:45 Rumbo al aeropuerto (en el mismo distrito de Bao'an), parada de 45 minutos en *OH Bay* para visitar la surrealista *Librería Zhongshuge* (su icónica estantería espiral roja de 11 metros y espejos infinitos).",
+          "evening": "16:00 Llegada al vanguardista Aeropuerto de Shenzhen Bao'an (terminal inspirada en una manta raya gigante diseñada por Massimiliano Fuksas). Vuelo hacia Shanghái. Llegada a las 19:30, check-in y primer paseo nocturno por *The Bund* contemplando el skyline iluminado de Pudong reflejado en el río Huangpu.",
           "hotel": "The Radisson Collection Hyland Shanghai / The Les Suites Orient Bund Shanghai (2 habitaciones ejecutivas con vistas al Bund o Nanjing Road). East Nanjing Road, Shanghái.",
           "gastro": "*Hongshao Rou* tradicional (panceta de cerdo confitada glaseada con salsa de soja oscura, vino Shaoxing y azúcar de roca) en Shanghái.",
-          "links": "DJI Flagship Store: https://www.dji.com | Shenzhen Airport: https://www.szairport.com",
+          "links": "DJI Flagship Store: https://www.dji.com | HAUS NOWHERE: https://www.gentlemonster.com | Shenzhen Airport: https://www.szairport.com",
           "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/DJI_Headquarters_Tower.jpg/960px-DJI_Headquarters_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "tags": [
             "Gran Traslado",
@@ -2556,6 +2602,28 @@ const TRIPS_DATA = {
               "desc": "Terminal moderna del Aeropuerto Internacional de Shanghái Pudong"
             }
           ]
+        }
+      ],
+      "practical_notes": [
+        {
+          "icon": "⚖️",
+          "title": "Decisión Pendiente (Día 3): Gran Muralla",
+          "text": "Queda abierta la elección entre Jinshanling (trekking salvaje de 4h sin multitudes, a 2h30' de Pekín) o Mutianyu (a 1h30', con teleférico y bajada en tobogán alpino, ideal para ahorrar piernas). Badaling queda descartada por masificación."
+        },
+        {
+          "icon": "🚪",
+          "title": "Puertas Clave en Pekín (Días 2 y 4)",
+          "text": "Ciudad Prohibida: sentido único obligatorio Sur → Norte (entrada por Wumen, salida hacia Jingshan; imposible entrar desde Jingshan). Templo del Cielo: Sur → Norte en taxi o Puerta Este en Metro L5. Palacio de Verano: ruta lineal Puerta Este → Colina Longevidad → Puerta Norte (cerrados los lunes los interiores)."
+        },
+        {
+          "icon": "🛂",
+          "title": "Reservas UNESCO y Trenes (Agosto)",
+          "text": "Ciudad Prohibida (sale 7 días antes a las 20:00 hora local), Guerreros de Terracota, Zhangjiajie, Tianmen y los trenes bala Fuxing (salen 15 días antes) requieren reserva anticipada vinculada al pasaporte."
+        },
+        {
+          "icon": "📱",
+          "title": "Pagos, eSIM y Conectividad",
+          "text": "Imprescindible vincular Visa/Mastercard en Alipay y WeChat Pay antes de viajar (el efectivo apenas se usa). Para saltar bloqueos (Google, WhatsApp), usar eSIM internacional (Holafly/Airalo) y llevar instalada LetsVPN o Astrill para el WiFi de hoteles."
         }
       ]
     }
@@ -2797,7 +2865,7 @@ const MAP_ROUTES = {
           39.9042,
           116.4074
         ],
-        "desc": "Ciudad Prohibida, Gran Muralla Jinshanling y Templo del Cielo",
+        "desc": "Ciudad Prohibida, Gran Muralla (Jinshanling o Mutianyu) y Templo del Cielo",
         "dayIdx": 0
       },
       {
@@ -2857,7 +2925,7 @@ const MAP_ROUTES = {
           22.5431,
           114.0579
         ],
-        "desc": "Huaqiangbei, Flagship de DJI, Ping An 599m, drones y robotaxis",
+        "desc": "Huaqiangbei, Gangxia North, DJI, HAUS NOWHERE, Ping An 599m y Zhongshuge",
         "dayIdx": 17
       },
       {
@@ -2873,18 +2941,81 @@ const MAP_ROUTES = {
     ]
   }
 };
-
 const tripMaps = {};
+const tripMarkers = {};
+let activeTripId = 'china';
+let lightboxItems = [];
+let lightboxIdx = 0;
+
+function safeGetStorage(key) {
+  try {
+    return window.localStorage ? window.localStorage.getItem(key) : null;
+  } catch (e) {
+    return null;
+  }
+}
+
+function safeSetStorage(key, val) {
+  try {
+    if (window.localStorage) window.localStorage.setItem(key, val);
+  } catch (e) {}
+}
+
+function escapeHtml(str) {
+  if (!str) return '';
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function escapeAttr(str) {
+  return escapeHtml(str).replace(/'/g, '&#39;').replace(/"/g, '&quot;');
+}
+
+function formatRichText(text) {
+  if (!text) return '';
+  const safe = escapeHtml(text);
+  return safe.replace(/(^|[^\d-])\*([^\s*][^*\n]*?[^\s*]|[^\s*])\*/g, '$1<strong>$2</strong>');
+}
+
+function linkifyText(text) {
+  if (!text) return '';
+  const safe = escapeHtml(text);
+  return safe.replace(/(https?:\/\/[^\s|<]+)/g, "<a href='$1' target='_blank' rel='noopener noreferrer'>$1</a>");
+}
+
+function parseDayRange(numStr) {
+  if (!numStr) return [1, 1];
+  const matches = String(numStr).match(/\d+/g);
+  if (!matches || matches.length === 0) return [1, 1];
+  const start = parseInt(matches[0], 10);
+  const end = matches.length > 1 ? parseInt(matches[1], 10) : start;
+  return [start, end];
+}
+
+function getStopForDay(tripId, dayNumber) {
+  const routeInfo = (typeof MAP_ROUTES !== 'undefined' && MAP_ROUTES) ? MAP_ROUTES[tripId] : null;
+  if (!routeInfo || !routeInfo.stops) return null;
+  for (let i = 0; i < routeInfo.stops.length; i++) {
+    const [start, end] = parseDayRange(routeInfo.stops[i].num);
+    if (dayNumber >= start && dayNumber <= end) {
+      return { idx: i, stop: routeInfo.stops[i], color: routeInfo.color };
+    }
+  }
+  return null;
+}
 
 document.addEventListener('DOMContentLoaded', () => {
   renderApp();
   initTabs();
-  initFilterButtons();
+  initTimelineControls();
   initComparisonModal();
+  initLightbox();
+  initScrollTopButton();
 
-  // Initialize initial map for active tab
   setTimeout(() => {
-    initTripMap('filipinas');
+    initTripMap(activeTripId);
   }, 200);
 });
 
@@ -2893,89 +3024,174 @@ function renderApp() {
   if (!container) return;
   container.innerHTML = '';
 
-  TRIPS_DATA.trips.forEach((trip, tIdx) => {
+  TRIPS_DATA.trips.forEach((trip) => {
+    const isDefault = trip.id === 'china';
     const panel = document.createElement('div');
-    panel.className = `trip-panel ${tIdx === 0 ? 'active' : ''}`;
+    panel.className = `trip-panel ${isDefault ? 'active' : ''} ${trip.id}-theme`;
     panel.id = `panel-${trip.id}`;
 
     const routeInfo = (typeof MAP_ROUTES !== 'undefined' && MAP_ROUTES) ? MAP_ROUTES[trip.id] : null;
     let routeRibbonHtml = '';
+    let stageFilterHtml = '';
     if (routeInfo) {
       routeRibbonHtml = routeInfo.stops.map((s, sIdx) => `
-        <div class='route-step-pill' onclick='focusMapStop("${trip.id}", ${sIdx}, ${s.dayIdx})'>
-          <span class='step-badge'>${s.num}</span>
-          <span>${s.name}</span>
+        <div class='route-step-pill ${sIdx === 0 ? 'active' : ''}' data-stop='${sIdx}' onclick='focusMapStop("${trip.id}", ${sIdx}, ${s.dayIdx})'>
+          <span class='stop-num-dot' style='background-color: ${routeInfo.color};'>${sIdx + 1}</span>
+          <span class='step-badge'>${escapeHtml(s.num)}</span>
+          <span>${escapeHtml(s.name)}</span>
         </div>
         ${sIdx < routeInfo.stops.length - 1 ? "<span class='route-arrow'>➔</span>" : ""}
       `).join('');
+
+      stageFilterHtml = `
+        <button type='button' class='stage-pill-btn active' data-stage='all'>Todas las etapas</button>
+        ${routeInfo.stops.map((s, sIdx) => `
+          <button type='button' class='stage-pill-btn' data-stage='${sIdx}'>#${sIdx + 1} ${escapeHtml(s.name)}</button>
+        `).join('')}
+      `;
     }
 
-    // Render Highlights
-    const highlightsHtml = trip.highlights.map(h => `
-      <div class='highlight-card'>
-        <div class='highlight-icon'>${h.icon}</div>
-        <div class='highlight-title'>${h.title}</div>
-        <div class='highlight-desc'>${h.desc}</div>
+    // Highlights
+    const highlightsHtml = (trip.highlights || []).map((h, hIdx) => `
+      <div class='highlight-chip'>
+        <span class='highlight-num'>${hIdx + 1}</span>
+        <span>${escapeHtml(h)}</span>
       </div>
     `).join('');
 
-    // Render Gallery
+    // Gallery
     const galleryHtml = trip.gallery.map(g => `
       <div class='gallery-card'>
-        <div class='gallery-img-wrapper'>
-          <img src='${g.img}' alt='${g.title}' loading='lazy' />
-          <span class='gallery-loc-pill'>📍 ${g.location}</span>
+        <div class='gallery-img-wrapper' onclick='openLightboxFromEl(this)' data-src='${escapeAttr(g.img)}' data-caption='${escapeAttr(g.title + " — " + g.location)}'>
+          <img src='${g.img}' alt='${escapeAttr(g.title)}' loading='lazy' />
+          <span class='gallery-loc-pill'>📍 ${escapeHtml(g.location)}</span>
         </div>
         <div class='gallery-content'>
-          <h4 class='gallery-item-title'>${g.title}</h4>
-          <p class='gallery-item-desc'>${g.desc}</p>
+          <h4 class='gallery-item-title'>${escapeHtml(g.title)}</h4>
+          <p class='gallery-item-desc'>${escapeHtml(g.desc)}</p>
         </div>
       </div>
     `).join('');
 
-    // Render Gastro
-    const gastroHtml = trip.gastro.map(item => `
-      <div class='gastro-card'>
-        <div class='gastro-icon'>🍽️</div>
-        <div>
-          <h4 class='gastro-dish'>${item.dish}</h4>
-          <p class='gastro-desc'>${item.desc}</p>
+    // Gastro
+    const gastroHtml = trip.gastro.map(item => {
+      const dishTitle = item.name || item.dish || '';
+      const imgHtml = item.img
+        ? `<div class='gastro-img-wrapper' onclick='openLightboxFromEl(this)' data-src='${escapeAttr(item.img)}' data-caption='${escapeAttr(dishTitle + (item.tag ? " (" + item.tag + ")" : ""))}'>
+             <img src='${item.img}' alt='${escapeAttr(dishTitle)}' loading='lazy' />
+             ${item.tag ? `<span class='gastro-tag-pill'>📍 ${escapeHtml(item.tag)}</span>` : ''}
+           </div>`
+        : `<div style='padding: 1rem 1.25rem 0;'>${item.tag ? `<span class='gastro-card-badge'>📍 ${escapeHtml(item.tag)}</span>` : ''}</div>`;
+      return `
+        <div class='gastro-card'>
+          ${imgHtml}
+          <div class='gastro-content'>
+            <h4 class='gastro-dish'>${escapeHtml(dishTitle)}</h4>
+            <p class='gastro-desc'>${escapeHtml(item.desc)}</p>
+          </div>
         </div>
-      </div>
-    `).join('');
+      `;
+    }).join('');
 
-    // Render Days Timeline
+    const savedWallChoice = safeGetStorage(`wall_choice_${trip.id}`);
+
+    // Days Timeline
     const daysHtml = trip.days.map((d, dIdx) => {
+      const dayNumber = dIdx + 1;
+      const stopInfo = getStopForDay(trip.id, dayNumber);
+      const stopIdxAttr = stopInfo ? stopInfo.idx : -1;
+
       let tagsHtml = d.tags.map(t => {
         let cls = 'nature';
         if (t.includes('Cultura') || t.includes('Historia') || t.includes('Patrimonio')) cls = 'culture';
         if (t.includes('Traslado') || t.includes('Vuelo') || t.includes('Tren')) cls = 'transit';
         if (t.includes('Gastro')) cls = 'gastro';
-        return `<span class='tag-badge ${cls}'>${t}</span>`;
+        return `<span class='tag-badge ${cls}'>${escapeHtml(t)}</span>`;
       }).join('');
 
-      let openClass = dIdx === 0 ? 'open' : '';
+      if (d.decision) {
+        tagsHtml = `<span class='decision-pill-badge'>⚖️ Decisión abierta</span>` + tagsHtml;
+      }
 
-      // 3 Photos Grid
+      const openClass = (dIdx === 0 || d.decision) ? 'open' : '';
+
+      const mapBadgeHtml = stopInfo
+        ? `<span class='day-map-badge' title='Ver Parada #${stopInfo.idx + 1} en el mapa' onclick='event.stopPropagation(); jumpToMapStop("${trip.id}", ${stopInfo.idx})'>
+             <span class='map-dot' style='background-color: ${stopInfo.color};'>${stopInfo.idx + 1}</span>
+             <span>📍 ${escapeHtml(stopInfo.stop.name)}</span>
+           </span>`
+        : '';
+
+      const mapLocationBarHtml = stopInfo
+        ? `<div class='day-map-location-bar'>
+             <span>🗺️ <strong>Etapa en el Mapa:</strong> Parada #${stopInfo.idx + 1} — ${escapeHtml(stopInfo.stop.name)} (${escapeHtml(stopInfo.stop.num)})</span>
+             <button type='button' class='btn-jump-map' onclick='jumpToMapStop("${trip.id}", ${stopInfo.idx})'>Ver parada en el mapa ↑</button>
+           </div>`
+        : '';
+
+      let decisionHtml = '';
+      if (d.decision) {
+        const statusText = savedWallChoice === 'A'
+          ? '✅ Pre-seleccionada: Opción A (Jinshanling)'
+          : savedWallChoice === 'B'
+            ? '✅ Pre-seleccionada: Opción B (Mutianyu)'
+            : '⏳ Pendiente de decidir en grupo';
+        const statusCls = savedWallChoice ? 'decided' : '';
+        decisionHtml = `
+          <div class='day-decision-box' id='decision-box-${trip.id}'>
+            <div class='decision-header-row'>
+              <h4 class='decision-box-title'>${escapeHtml(d.decision.title)}</h4>
+              <span class='decision-status-pill ${statusCls}' id='decision-status-${trip.id}'>${statusText}</span>
+            </div>
+            <div class='decision-grid'>
+              ${d.decision.options.map((opt, oIdx) => {
+                const code = oIdx === 0 ? 'A' : 'B';
+                const isSelected = savedWallChoice === code;
+                return `
+                  <div class='decision-option-card ${opt.theme || 'green'} ${isSelected ? 'selected' : ''}' data-opt='${code}'>
+                    <span class='option-badge'>${escapeHtml(opt.badge)}</span>
+                    <h5 class='option-title'>${escapeHtml(opt.name)}</h5>
+                    <div class='option-meta'>${escapeHtml(opt.meta)}</div>
+                    <p class='option-desc'>${escapeHtml(opt.desc)}</p>
+                    <ul class='option-list pros'>
+                      ${opt.pros.map(p => `<li>✅ ${escapeHtml(p)}</li>`).join('')}
+                    </ul>
+                    <ul class='option-list cons'>
+                      ${opt.cons.map(c => `<li>❌ ${escapeHtml(c)}</li>`).join('')}
+                    </ul>
+                    <button type='button' class='btn-select-option' onclick='selectWallOption("${trip.id}", "${code}", "${escapeAttr(opt.name)}")'>
+                      ${isSelected ? '✓ Opción pre-seleccionada' : `Marcar Opción ${code} como favorita`}
+                    </button>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      }
+
       const photosGridHtml = `
         <div class='day-photos-grid'>
           ${d.photos.map(p => `
             <div class='day-photo-card'>
-              <div class='day-photo-wrapper'>
-                <img src='${p.url}' alt='${p.caption}' loading='lazy' onerror="this.onerror=null;this.src='${d.photo}';"/>
-                <div class='photo-overlay-badge'>${p.caption}</div>
+              <div class='day-photo-wrapper' onclick='openLightboxFromEl(this)' data-src='${escapeAttr(p.url)}' data-caption='${escapeAttr(d.num + ": " + p.caption)}'>
+                <img src='${p.url}' alt='${escapeAttr(p.caption)}' loading='lazy' onerror="this.onerror=null;this.src='${d.photo}';"/>
+                <div class='photo-overlay-badge'>${escapeHtml(p.caption)}</div>
               </div>
             </div>
           `).join('')}
         </div>
       `;
 
+      const searchBlob = `${d.num} ${d.title} ${stopInfo ? stopInfo.stop.name : ''} ${d.transp} ${d.morning} ${d.afternoon} ${d.evening} ${d.hotel} ${d.gastro}`.toLowerCase();
+
       return `
-        <div class='day-card ${openClass}' id='card-${trip.id}-day-${dIdx}' data-tags='${d.tags.join(',')}'>
+        <div class='day-card ${openClass}' id='card-${trip.id}-day-${dIdx}' data-tags='${escapeAttr(d.tags.join(','))}' data-stage='${stopIdxAttr}' data-search='${escapeAttr(searchBlob)}'>
           <div class='day-header' onclick='toggleDayCard(this)'>
             <div class='day-header-left'>
-              <span class='day-pill'>${d.num}</span>
-              <span class='day-title-text'>${d.title}</span>
+              <span class='day-pill'>${escapeHtml(d.num)}</span>
+              ${mapBadgeHtml}
+              <span class='day-title-text'>${escapeHtml(d.title)}</span>
             </div>
             <div class='day-tags'>
               ${tagsHtml}
@@ -2985,31 +3201,33 @@ function renderApp() {
           <div class='day-body'>
             ${photosGridHtml}
             <div class='day-body-content'>
+              ${mapLocationBarHtml}
               <div class='day-logistics-box'>
-                <span>🚗</span> <strong>Logística:</strong> ${d.transp}
+                <span>🚗</span> <div><strong>Logística:</strong> ${formatRichText(d.transp)}</div>
               </div>
               <div class='time-slot'>
                 <strong>🌅 Mañana:</strong>
-                <span>${d.morning}</span>
+                <span>${formatRichText(d.morning)}</span>
               </div>
+              ${decisionHtml}
               <div class='time-slot'>
                 <strong>☀️ Tarde:</strong>
-                <span>${d.afternoon}</span>
+                <span>${formatRichText(d.afternoon)}</span>
               </div>
               <div class='time-slot'>
                 <strong>🌙 Noche:</strong>
-                <span>${d.evening}</span>
+                <span>${formatRichText(d.evening)}</span>
               </div>
               <div class='day-hotel-box'>
                 <span>🏨</span>
-                <div><strong>Alojamiento Recomendado:</strong> ${d.hotel}</div>
+                <div><strong>Alojamiento Recomendado:</strong> ${formatRichText(d.hotel)}</div>
               </div>
               <div class='day-gastro-box'>
                 <span>🍽️</span>
-                <div><strong>Gastronomía Destacada:</strong> ${d.gastro}</div>
+                <div><strong>Gastronomía Destacada:</strong> ${formatRichText(d.gastro)}</div>
               </div>
               <div class='day-links-box'>
-                <span>🔗 Enlaces:</span> ${d.links}
+                <span>🔗 Enlaces:</span> ${linkifyText(d.links)}
               </div>
             </div>
           </div>
@@ -3017,30 +3235,54 @@ function renderApp() {
       `;
     }).join('');
 
+    const practicalHtml = (trip.practical_notes && trip.practical_notes.length)
+      ? `<div class='section-block' id='practical-section-${trip.id}'>
+           <h3 class='section-block-title'>
+             <span>🧭</span> Guía Práctica, Puertas y Decisiones Clave
+           </h3>
+           <div class='practical-grid'>
+             ${trip.practical_notes.map(n => `
+               <div class='practical-card'>
+                 <h4><span>${n.icon}</span> ${escapeHtml(n.title)}</h4>
+                 <p>${escapeHtml(n.text)}</p>
+               </div>
+             `).join('')}
+           </div>
+         </div>`
+      : '';
+
+    const budgetStatHtml = trip.stats.budget
+      ? `<div class='stat-item'>
+           <span class='stat-label'>Presupuesto Est.</span>
+           <span class='stat-val'>${escapeHtml(trip.stats.budget)}</span>
+         </div>`
+      : '';
+
     panel.innerHTML = `
       <!-- Hero -->
       <div class='trip-hero' style='background-image: url("${trip.hero_img}");'>
         <div class='hero-content'>
           <div class='hero-badge-pill'>${trip.flag} PROPUESTA OFICIAL 3 SEMANAS</div>
-          <h2 class='hero-title'>${trip.title}</h2>
-          <p class='hero-subtitle'>${trip.subtitle}</p>
+          <h2 class='hero-title'>${escapeHtml(trip.title)}</h2>
+          <p class='hero-subtitle'>${escapeHtml(trip.subtitle)}</p>
           <div class='hero-stats-row'>
             <div class='stat-item'>
               <span class='stat-label'>Duración</span>
-              <span class='stat-val'>${trip.stats.duration}</span>
+              <span class='stat-val'>${escapeHtml(trip.stats.duration)}</span>
             </div>
             <div class='stat-item'>
               <span class='stat-label'>Ritmo</span>
-              <span class='stat-val'>${trip.stats.pace}</span>
+              <span class='stat-val'>${escapeHtml(trip.stats.pace)}</span>
             </div>
             <div class='stat-item'>
               <span class='stat-label'>Balance</span>
-              <span class='stat-val'>${trip.stats.culture_pct} Cult / ${trip.stats.nature_pct} Nat</span>
+              <span class='stat-val'>${escapeHtml(trip.stats.culture_pct)} Cult / ${escapeHtml(trip.stats.nature_pct)} Nat</span>
             </div>
             <div class='stat-item'>
               <span class='stat-label'>Época Ideal</span>
-              <span class='stat-val'>${trip.stats.best_season}</span>
+              <span class='stat-val'>${escapeHtml(trip.stats.best_season)}</span>
             </div>
+            ${budgetStatHtml}
           </div>
           <a href='${trip.doc_file}' class='btn-download-docx' download>
             📥 Descargar Itinerario Word Completo (.docx)
@@ -3048,30 +3290,51 @@ function renderApp() {
         </div>
       </div>
 
+      <!-- Quick Section Jump Bar -->
+      <div class='quick-nav-bar'>
+        <span class='quick-nav-label'>Ir a:</span>
+        <button type='button' class='quick-nav-pill' onclick='scrollToSection("map-section-${trip.id}")'>🗺️ Mapa</button>
+        <button type='button' class='quick-nav-pill' onclick='scrollToSection("highlights-section-${trip.id}")'>✨ Imprescindibles</button>
+        <button type='button' class='quick-nav-pill' onclick='scrollToSection("gallery-section-${trip.id}")'>📸 Galería</button>
+        <button type='button' class='quick-nav-pill' onclick='scrollToSection("days-section-${trip.id}")'>🗓️ 21 Días</button>
+        <button type='button' class='quick-nav-pill' onclick='scrollToSection("gastro-section-${trip.id}")'>🍜 Gastronomía</button>
+        ${trip.practical_notes && trip.practical_notes.length ? `<button type='button' class='quick-nav-pill' onclick='scrollToSection("practical-section-${trip.id}")'>🧭 Guía Práctica</button>` : ''}
+      </div>
+
       <!-- DNA Match -->
       <div class='dna-match-card ${trip.id}'>
         <div class='dna-title'>
           <span>🧬</span> Por qué este destino encaja al 100% con vuestro ADN Viajero
         </div>
-        <p class='dna-text'>${trip.dna_match}</p>
+        <p class='dna-text'>${escapeHtml(trip.dna_match)}</p>
       </div>
 
       <!-- Interactive Route Map Section -->
-      <div class='trip-map-section'>
+      <div class='trip-map-section' id='map-section-${trip.id}'>
         <div class='map-header-row'>
-          <h3 class='map-title'><span>🗺️</span> Mapa de la Expedición y Trazado de la Ruta</h3>
-          <span class='map-hint'>Haz clic en los puntos numerados o en la barra inferior para ver cada etapa y saltar al día</span>
+          <h3 class='map-title'><span>🗺️</span> Mapa de la Expedición y Paradas Numeradas</h3>
+          <span class='map-hint'>Los números #1–#${routeInfo ? routeInfo.stops.length : ''} coinciden con los badges de cada día abajo</span>
         </div>
         <div id='map-${trip.id}' class='trip-map-container'></div>
-        <div class='route-ribbon'>
+        <div class='route-ribbon' id='ribbon-${trip.id}'>
           ${routeRibbonHtml}
         </div>
       </div>
 
-      <!-- Visual Wonders Gallery -->
-      <div class='section-block'>
+      <!-- Trip Highlights -->
+      <div class='section-block' id='highlights-section-${trip.id}'>
         <h3 class='section-block-title'>
-          <span>📸</span> Galería Visual de Maravillas Reales
+          <span>✨</span> Hitos Imprescindibles de la Expedición
+        </h3>
+        <div class='highlights-grid'>
+          ${highlightsHtml}
+        </div>
+      </div>
+
+      <!-- Visual Wonders Gallery -->
+      <div class='section-block' id='gallery-section-${trip.id}'>
+        <h3 class='section-block-title'>
+          <span>📸</span> Galería Visual de Maravillas Reales <small style='font-size:0.82rem; font-weight:500; color:#64748b;'>(clic en cualquier foto para ampliar)</small>
         </h3>
         <div class='gallery-grid'>
           ${galleryHtml}
@@ -3079,15 +3342,28 @@ function renderApp() {
       </div>
 
       <!-- Day by Day Timeline -->
-      <div class='section-block'>
+      <div class='section-block' id='days-section-${trip.id}'>
         <h3 class='section-block-title'>
           <span>🗓️</span> Itinerario Detallado Día a Día (21 Días — 3 Fotos Reales por Día)
         </h3>
-        <div class='days-filter-bar' data-trip='${trip.id}'>
-          <button class='filter-btn active' data-filter='all'>Todos los días (21)</button>
-          <button class='filter-btn' data-filter='nature'>🌿 Naturaleza & Aventura</button>
-          <button class='filter-btn' data-filter='culture'>🏛️ Cultura & Patrimonio</button>
-          <button class='filter-btn' data-filter='transit'>✈️ Grandes Traslados</button>
+        <div class='timeline-controls-stack' data-trip='${trip.id}'>
+          <div class='timeline-search-row'>
+            <input type='text' class='timeline-search-input' data-trip='${trip.id}' placeholder='🔍 Buscar lugar, ciudad o actividad (ej. Muralla, DJI, Panda, tren, kayak)...' />
+            <span class='days-count-badge' id='count-badge-${trip.id}'>Mostrando 21 de 21 días</span>
+          </div>
+          <div class='stage-filter-pills' data-trip='${trip.id}'>
+            ${stageFilterHtml}
+          </div>
+          <div class='days-filter-bar' data-trip='${trip.id}'>
+            <button class='filter-btn active' data-filter='all'>Todos los días (21)</button>
+            <button class='filter-btn' data-filter='nature'>🌿 Naturaleza & Aventura</button>
+            <button class='filter-btn' data-filter='culture'>🏛️ Cultura & Patrimonio</button>
+            <button class='filter-btn' data-filter='transit'>✈️ Grandes Traslados</button>
+            <div class='filter-actions-right'>
+              <button type='button' class='filter-action-btn' onclick='toggleAllDays("${trip.id}", true)'>Expandir todos</button>
+              <button type='button' class='filter-action-btn' onclick='toggleAllDays("${trip.id}", false)'>Contraer todos</button>
+            </div>
+          </div>
         </div>
         <div class='days-timeline' id='timeline-${trip.id}'>
           ${daysHtml}
@@ -3095,7 +3371,7 @@ function renderApp() {
       </div>
 
       <!-- Gastro Section -->
-      <div class='section-block'>
+      <div class='section-block' id='gastro-section-${trip.id}'>
         <h3 class='section-block-title'>
           <span>🍜</span> Experiencias Gastronómicas Autóctonas
         </h3>
@@ -3103,10 +3379,42 @@ function renderApp() {
           ${gastroHtml}
         </div>
       </div>
+
+      ${practicalHtml}
     `;
 
     container.appendChild(panel);
   });
+}
+
+function selectWallOption(tripId, code, name) {
+  safeSetStorage(`wall_choice_${tripId}`, code);
+  const box = document.getElementById(`decision-box-${tripId}`);
+  const status = document.getElementById(`decision-status-${tripId}`);
+  if (status) {
+    status.textContent = `✅ Pre-seleccionada: Opción ${code} (${name.split(' ')[0]})`;
+    status.classList.add('decided');
+  }
+  if (box) {
+    box.querySelectorAll('.decision-option-card').forEach(card => {
+      const cardCode = card.getAttribute('data-opt');
+      const btn = card.querySelector('.btn-select-option');
+      if (cardCode === code) {
+        card.classList.add('selected');
+        if (btn) btn.textContent = '✓ Opción pre-seleccionada';
+      } else {
+        card.classList.remove('selected');
+        if (btn) btn.textContent = `Marcar Opción ${cardCode} como favorita`;
+      }
+    });
+  }
+}
+
+function scrollToSection(id) {
+  const el = document.getElementById(id);
+  if (el) {
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
 }
 
 function initTripMap(tripId) {
@@ -3133,7 +3441,6 @@ function initTripMap(tripId) {
     maxZoom: 18
   }).addTo(map);
 
-  // Draw Polyline Route
   const latlngs = routeData.stops.map(s => s.coords);
   L.polyline(latlngs, {
     color: routeData.color,
@@ -3143,11 +3450,12 @@ function initTripMap(tripId) {
     smoothFactor: 1
   }).addTo(map);
 
-  // Add Custom Markers
+  tripMarkers[tripId] = [];
+
   routeData.stops.forEach((stop, idx) => {
     const customIcon = L.divIcon({
       className: 'custom-map-pin',
-      html: `<div style="background-color: ${routeData.color}; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 800; font-size: 11px; border: 2.5px solid #fff; box-shadow: 0 3px 8px rgba(0,0,0,0.35);">${idx+1}</div>`,
+      html: `<div style="background-color: ${routeData.color}; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 800; font-size: 11px; border: 2.5px solid #fff; box-shadow: 0 3px 8px rgba(0,0,0,0.35);">${idx + 1}</div>`,
       iconSize: [28, 28],
       iconAnchor: [14, 14],
       popupAnchor: [0, -14]
@@ -3155,34 +3463,79 @@ function initTripMap(tripId) {
 
     const marker = L.marker(stop.coords, { icon: customIcon }).addTo(map);
 
+    const [startDay, endDay] = parseDayRange(stop.num);
+    let dayButtonsHtml = '';
+    for (let d = startDay; d <= endDay; d++) {
+      dayButtonsHtml += `<button class='popup-btn' onclick='scrollToDayCard("${tripId}", ${d - 1})'>Día ${d}</button>`;
+    }
+
     const popupHtml = `
       <div class='map-popup-card'>
-        <span class='popup-tag' style='color: ${routeData.color};'>${stop.num}</span>
+        <span class='popup-tag' style='color: ${routeData.color};'>Parada #${idx + 1} · ${stop.num}</span>
         <h4 class='popup-title'>${stop.name}</h4>
         <p class='popup-desc'>${stop.desc}</p>
-        <button class='popup-btn' onclick='scrollToDayCard("${tripId}", ${stop.dayIdx})'>Ver Día en el Itinerario ➔</button>
+        <div class='popup-days-row'>
+          ${dayButtonsHtml}
+        </div>
       </div>
     `;
 
     marker.bindPopup(popupHtml);
+    marker.on('click', () => setActiveRibbonPill(tripId, idx));
+    tripMarkers[tripId].push(marker);
   });
 
   tripMaps[tripId] = map;
 }
 
+function setActiveRibbonPill(tripId, stopIdx) {
+  const ribbon = document.getElementById(`ribbon-${tripId}`);
+  if (!ribbon) return;
+  ribbon.querySelectorAll('.route-step-pill').forEach((pill, i) => {
+    if (i === stopIdx) {
+      pill.classList.add('active');
+      pill.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    } else {
+      pill.classList.remove('active');
+    }
+  });
+}
+
 function focusMapStop(tripId, stopIdx, dayIdx) {
+  setActiveRibbonPill(tripId, stopIdx);
   const routeData = (typeof MAP_ROUTES !== 'undefined' && MAP_ROUTES) ? MAP_ROUTES[tripId] : null;
   const map = tripMaps[tripId];
+  const marker = tripMarkers[tripId] && tripMarkers[tripId][stopIdx];
   if (routeData && map && routeData.stops[stopIdx]) {
-    const stop = routeData.stops[stopIdx];
-    map.setView(stop.coords, Math.max(map.getZoom(), 8), { animate: true });
+    map.setView(routeData.stops[stopIdx].coords, Math.max(map.getZoom(), 7), { animate: true });
+    if (marker) marker.openPopup();
   }
   scrollToDayCard(tripId, dayIdx);
+}
+
+function jumpToMapStop(tripId, stopIdx) {
+  const mapSec = document.getElementById(`map-section-${tripId}`);
+  if (mapSec) {
+    mapSec.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+  initTripMap(tripId);
+  setActiveRibbonPill(tripId, stopIdx);
+  setTimeout(() => {
+    const routeData = (typeof MAP_ROUTES !== 'undefined' && MAP_ROUTES) ? MAP_ROUTES[tripId] : null;
+    const map = tripMaps[tripId];
+    const marker = tripMarkers[tripId] && tripMarkers[tripId][stopIdx];
+    if (routeData && map && routeData.stops[stopIdx]) {
+      map.invalidateSize();
+      map.setView(routeData.stops[stopIdx].coords, Math.max(map.getZoom(), 8), { animate: true });
+      if (marker) marker.openPopup();
+    }
+  }, 300);
 }
 
 function scrollToDayCard(tripId, dayIdx) {
   const card = document.getElementById(`card-${tripId}-day-${dayIdx}`);
   if (card) {
+    card.style.display = 'block';
     if (!card.classList.contains('open')) {
       card.classList.add('open');
     }
@@ -3200,6 +3553,17 @@ function toggleDayCard(headerElement) {
   card.classList.toggle('open');
 }
 
+function toggleAllDays(tripId, expand) {
+  const timeline = document.getElementById(`timeline-${tripId}`);
+  if (!timeline) return;
+  timeline.querySelectorAll('.day-card').forEach(card => {
+    if (card.style.display !== 'none') {
+      if (expand) card.classList.add('open');
+      else card.classList.remove('open');
+    }
+  });
+}
+
 function initTabs() {
   const tabButtons = document.querySelectorAll('.tab-btn');
   tabButtons.forEach(btn => {
@@ -3208,6 +3572,7 @@ function initTabs() {
       btn.classList.add('active');
 
       const targetId = btn.getAttribute('data-tab');
+      activeTripId = targetId;
       document.querySelectorAll('.trip-panel').forEach(panel => {
         panel.classList.remove('active');
       });
@@ -3216,7 +3581,6 @@ function initTabs() {
         targetPanel.classList.add('active');
         window.scrollTo({ top: 0, behavior: 'smooth' });
 
-        // Initialize or refresh Leaflet map
         setTimeout(() => {
           initTripMap(targetId);
         }, 200);
@@ -3225,37 +3589,137 @@ function initTabs() {
   });
 }
 
-function initFilterButtons() {
-  document.querySelectorAll('.days-filter-bar').forEach(bar => {
-    const tripId = bar.getAttribute('data-trip');
-    const timeline = document.getElementById('timeline-' + tripId);
-    if (!timeline) return;
-    const buttons = bar.querySelectorAll('.filter-btn');
+function applyTimelineFilters(tripId) {
+  const stack = document.querySelector(`.timeline-controls-stack[data-trip="${tripId}"]`);
+  const timeline = document.getElementById(`timeline-${tripId}`);
+  if (!stack || !timeline) return;
 
-    buttons.forEach(btn => {
+  const activeCatBtn = stack.querySelector('.filter-btn.active');
+  const activeStageBtn = stack.querySelector('.stage-pill-btn.active');
+  const searchInput = stack.querySelector('.timeline-search-input');
+
+  const cat = activeCatBtn ? activeCatBtn.getAttribute('data-filter') : 'all';
+  const stage = activeStageBtn ? activeStageBtn.getAttribute('data-stage') : 'all';
+  const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
+
+  let visible = 0;
+  timeline.querySelectorAll('.day-card').forEach(card => {
+    const tags = card.getAttribute('data-tags') || '';
+    const cardStage = card.getAttribute('data-stage') || '';
+    const blob = card.getAttribute('data-search') || '';
+
+    let catOk = true;
+    if (cat === 'nature') catOk = tags.includes('Naturaleza') || tags.includes('Selva') || tags.includes('Marino');
+    else if (cat === 'culture') catOk = tags.includes('Cultura') || tags.includes('Historia') || tags.includes('Patrimonio');
+    else if (cat === 'transit') catOk = tags.includes('Traslado') || tags.includes('Vuelo') || tags.includes('Tren');
+
+    const stageOk = (stage === 'all') || (cardStage === stage);
+    const queryOk = !query || blob.includes(query);
+
+    if (catOk && stageOk && queryOk) {
+      card.style.display = 'block';
+      visible++;
+    } else {
+      card.style.display = 'none';
+    }
+  });
+
+  const badge = document.getElementById(`count-badge-${tripId}`);
+  if (badge) {
+    badge.textContent = `Mostrando ${visible} de 21 días`;
+  }
+}
+
+function initTimelineControls() {
+  document.querySelectorAll('.timeline-controls-stack').forEach(stack => {
+    const tripId = stack.getAttribute('data-trip');
+    stack.querySelectorAll('.filter-btn').forEach(btn => {
       btn.addEventListener('click', () => {
-        buttons.forEach(b => b.classList.remove('active'));
+        stack.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
-
-        const filter = btn.getAttribute('data-filter');
-        const cards = timeline.querySelectorAll('.day-card');
-
-        cards.forEach(card => {
-          const tags = card.getAttribute('data-tags') || '';
-          if (filter === 'all') {
-            card.style.display = 'block';
-          } else if (filter === 'nature' && (tags.includes('Naturaleza') || tags.includes('Selva') || tags.includes('Marino'))) {
-            card.style.display = 'block';
-          } else if (filter === 'culture' && (tags.includes('Cultura') || tags.includes('Historia') || tags.includes('Patrimonio'))) {
-            card.style.display = 'block';
-          } else if (filter === 'transit' && (tags.includes('Traslado') || tags.includes('Vuelo') || tags.includes('Tren'))) {
-            card.style.display = 'block';
-          } else {
-            card.style.display = 'none';
-          }
-        });
+        applyTimelineFilters(tripId);
       });
     });
+
+    stack.querySelectorAll('.stage-pill-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        stack.querySelectorAll('.stage-pill-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        applyTimelineFilters(tripId);
+      });
+    });
+
+    const input = stack.querySelector('.timeline-search-input');
+    if (input) {
+      input.addEventListener('input', () => applyTimelineFilters(tripId));
+    }
+  });
+}
+
+function openLightboxFromEl(el) {
+  const panel = el.closest('.trip-panel');
+  if (!panel) return;
+  const clickable = Array.from(panel.querySelectorAll('[data-src]'));
+  lightboxItems = clickable.map(node => ({
+    src: node.getAttribute('data-src'),
+    caption: node.getAttribute('data-caption') || ''
+  }));
+  lightboxIdx = Math.max(0, clickable.indexOf(el));
+  showLightboxAt(lightboxIdx);
+}
+
+function showLightboxAt(idx) {
+  const overlay = document.getElementById('photo-lightbox');
+  const img = document.getElementById('lightbox-img');
+  const cap = document.getElementById('lightbox-caption');
+  if (!overlay || !img || !lightboxItems[idx]) return;
+  img.src = lightboxItems[idx].src;
+  img.alt = lightboxItems[idx].caption;
+  if (cap) cap.textContent = lightboxItems[idx].caption;
+  overlay.classList.add('open');
+  overlay.setAttribute('aria-hidden', 'false');
+}
+
+function initLightbox() {
+  const overlay = document.getElementById('photo-lightbox');
+  const closeBtn = document.getElementById('lightbox-close');
+  const prevBtn = document.getElementById('lightbox-prev');
+  const nextBtn = document.getElementById('lightbox-next');
+  if (!overlay) return;
+
+  const close = () => {
+    overlay.classList.remove('open');
+    overlay.setAttribute('aria-hidden', 'true');
+  };
+  const step = (delta) => {
+    if (!lightboxItems.length) return;
+    lightboxIdx = (lightboxIdx + delta + lightboxItems.length) % lightboxItems.length;
+    showLightboxAt(lightboxIdx);
+  };
+
+  if (closeBtn) closeBtn.addEventListener('click', close);
+  if (prevBtn) prevBtn.addEventListener('click', () => step(-1));
+  if (nextBtn) nextBtn.addEventListener('click', () => step(1));
+  overlay.addEventListener('click', (e) => {
+    if (e.target === overlay) close();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (!overlay.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') step(-1);
+    else if (e.key === 'ArrowRight') step(1);
+  });
+}
+
+function initScrollTopButton() {
+  const btn = document.getElementById('btn-scroll-top');
+  if (!btn) return;
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 500) btn.classList.add('visible');
+    else btn.classList.remove('visible');
+  });
+  btn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 }
 
