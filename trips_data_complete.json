@@ -1026,7 +1026,7 @@
         {
           "num": "Día 3",
           "title": "Del Altiplano al Desierto: Mercado de Paloquemao y Laberintos Rojos de la Tatacoa",
-          "transp": "Van privada exclusiva con conductor desde Bogotá descendiendo de la cordillera hacia el valle del río Magdalena en el departamento del Huila hasta el Desierto de la Tatacoa (280 km, 5h30' con paradas escénicas y almuerzo).",
+          "transp": "Van privada exclusiva con conductor desde Bogotá descendiendo de la cordillera hacia el valle del río Magdalena en el departamento del Huila hasta el Desierto de la Tatacoa (280 km, ~6h-6h30' contando tráfico de salida y paradas).",
           "morning": "07:00 Visita sensorial matutina a la Plaza de Mercado de Paloquemao: inmersión en los aromas y colores de Colombia con cata guiada de más de 12 frutas tropicales autóctonas (lulo, granadilla, maracuyá, uchuva, feijoa, guanábana, borojó y mangostino). Desayuno con arepa de huevo y jugo natural recién exprimido.",
           "afternoon": "08:45 Inicio del viaje por carretera descendiendo los Andes hacia el sur. Parada en Natagaima o Saldaña para almorzar un exquisito *Lechón Tolimense* tradicional. Llegada por la tarde a Villavieja y entrada al mágico Desierto de la Tatacoa (en realidad, un bosque seco tropical fosilizado de 330 km² con una geología de cañones esculpidos por la erosión milenaria). Check-in en el hotel.",
           "evening": "16:30 Caminata guiada por el laberinto rojo de *El Cuzco*: senderos serpenteantes entre colosales cárcavas y montículos de tierra rojiza y ocre salpicados de cactus gigantes de hasta 5 metros de altura. Puesta de sol de colores incandescentes. A las 20:00, sesión en el Observatorio Astronómico de la Tatacoa: al estar situado cerca del ecuador y libre de contaminación lumínica, los astrónomos locales enseñan a identificar constelaciones de ambos hemisferios a través de telescopios de alta potencia.",
@@ -1172,7 +1172,7 @@
         {
           "num": "Día 7",
           "title": "Ruta Escénica Andina hacia Medellín: La Ciudad de la Eterna Primavera",
-          "transp": "Van privada con conductor desde Salento hasta Medellín atravesando la Cordillera Central y descendiendo por el cañón del río Cauca (250 km, 5h30' de viaje panorámico) o vuelo corto doméstico Pereira -> Medellín Olaya Herrera (45').",
+          "transp": "Opción recomendada para ahorrar medio día: vuelo directo corto Pereira (PEI) o Armenia (AXM) -> Medellín Olaya Herrera (EOH, 45'). Alternativa panorámica por carretera: van privada atravesando la Cordillera Central y el cañón del río Cauca (250 km, ~6h30'-7h reales por tráfico de montaña).",
           "morning": "08:00 Salida temprana rumbo al norte. El recorrido por carretera atraviesa paisajes montañosos espectaculares: plantaciones de café, plataneras, caña de azúcar y pueblos de colonización antioqueña. Parada a media mañana para tomar un tinto de café recién colado y pan de yuca caliente en un parador de carretera con vistas al cañón.",
           "afternoon": "14:00 Llegada al Valle de Aburrá y entrada a Medellín (1.495 msnm). Check-in en el moderno y arbolado barrio de El Poblado o Laureles. Tiempo libre para descansar en el hotel.",
           "evening": "17:30 Paseo introductorio por el Parque Lleras y Provenza: el epicentro del ocio gastronómico de la ciudad, repleto de terrazas ajardinadas, cafeterías de diseño y restaurantes de autor. Cena en *Mondongo's* degustando una generosa *Bandeja Paisa* (frijoles cargamanto con chicharrón crujiente, carne molida, arroz, huevo frito, tajada de plátano maduro, arepa blanca y aguacate).",
@@ -1353,11 +1353,11 @@
         },
         {
           "num": "Día 12",
-          "title": "Del Caribe a Tayrona: Selva Húmeda Tropical, Cañaveral y Arrecifes",
-          "transp": "Funicular/teleférico en Monserrate. Vehículo privado para la excursión hacia la sabana norte hasta Zipaquirá (48 km, 1h por trayecto).",
-          "morning": "07:30 Ascenso temprano en funicular al Cerro de Monserrate (3.152 msnm): vistas panorámicas sobrecogedoras de toda la metrópolis de Bogotá. A las 10:00, visita guiada imprescindible al *Museo del Oro*: la mayor colección de orfebrería prehispánica del mundo con la legendaria Balsa Muisca de El Dorado, y paseo por las casonas coloniales de La Candelaria y el Museo Botero.",
-          "afternoon": "13:30 Almuerzo tradicional de ajiaco santafereño. Traslado hacia la sabana norte hasta la monumental *Catedral de Sal de Zipaquirá*: colosal templo subterráneo excavado a 180 metros de profundidad en el corazón de una montaña de sal fósil de 250 millones de años. Recorrido por el sobrecogedor Vía Crucis tallado en roca salina y la nave central con su cruz monumental de 16 metros iluminada con tecnología LED.",
-          "evening": "18:00 Regreso a Bogotá. Paseo nocturno por el vibrante barrio gastronómico de Usaquén o la Zona G y cena de autor en un restaurante andino.",
+          "title": "De la Sierra Nevada al Parque Nacional Natural Tayrona: Selva Húmeda y Cañaveral",
+          "transp": "Descenso en 4x4 desde Minca hasta la entrada principal de El Zaino del Parque Tayrona (50 km, 1h15'). Registro obligatorio de guardaparques, pago de tasas y seguro médico. Caminata de 2h30' por senderos de selva tropical.",
+          "morning": "07:30 Descenso temprano hacia el Caribe. Llegada a la taquilla de El Zaino del *Parque Nacional Natural Tayrona* (santuario sagrado ancestral de los cuatro pueblos indígenas de la Sierra: Kogui, Wiwa, Arhuaco y Kankuamo). Gestión del equipaje principal: dejar las maletas grandes en consigna vigilada y entrar solo con mochila ligera de trekking.",
+          "afternoon": "09:30 Inicio del trekking por pasarelas de madera ecológica y senderos de selva húmeda tropical bajo ceibas y caracolíes centenarios, habitados por monos aulladores, titíes cabeza blanca y mariposas Morpho azul metálico. Desembocadura en la costa atlántica en el sector de Cañaveral y la bravía playa de Arrecifes (espectacular paisaje de olas rompientes y bloques de granito, baño prohibido por corrientes).",
+          "evening": "14:30 Llegada al alojamiento integrado en la naturaleza. Almuerzo de pescado frito fresco frente al mar. Tarde de baño seguro en la ensenada protegida de Arenilla o en la piscina natural de La Piscina. Cena bajo las palmeras escuchando el oleaje caribeño.",
           "hotel": "Ecohabs Tayrona / Senda Koguiwa (2 cabañas de arquitectura bioclimática inspirada en las chozas tradicionales indígenas Kogui con terrazas privadas y techos de paja entre la vegetación tropical). Parque Tayrona.",
           "gastro": "*Pargo rojo* entero frito con arroz con coco dulce, patacones crujientes y ensalada de aguacate con lima.",
           "links": "Parque Nacional Natural Tayrona: https://www.parquesnacionales.gov.co/nuestros-parques/pnn-tayrona/",
@@ -1393,7 +1393,7 @@
           "transp": "Trekking a pie de día completo por el litoral del parque (aprox. 5 horas de caminata combinada entre senderos de arena, rocas y selva). Regreso por la tarde en lancha rápida a Taganga o a pie a El Zaino y traslado en van a Santa Marta (45').",
           "morning": "07:00 Salida matutina hacia La Piscina: un arrecife de coral natural sumergido que frena el oleaje caribeño creando una calma absoluta para practicar snorkel matutino con tortugas carey y peces de arrecife. A continuación, caminata de 40 minutos cruzando palmerales salvajes hasta llegar a la estampa más célebre de Colombia: *Cabo San Juan del Guía*.",
           "afternoon": "10:30 Descubrimiento de las dos playas gemelas de Cabo San Juan en forma de herradura, divididas por una colina de roca coronada por una choza de paja tradicional con hamacas colgantes. Baño en aguas turquesas y relax en la arena blanca. Excursión opcional de ascenso (1h30') por el empinado sendero de losas de piedra prehispánicas hacia las terrazas arqueológicas de *Pueblito Chairama*, antiguo centro ceremonial de la cultura Tayrona.",
-          "evening": "15:00 Almuerzo marinero y comienzo del retorno. Regreso caminando hacia la salida de El Zaino o embarque en lancha rápida en Cabo San Juan que bordea los acantilados marinos del parque hasta la bahía de Taganga (45' de emocionante travesía marítima). Traslado al centro histórico de Santa Marta. Check-in y cena en el Callejón del Correo.",
+          "evening": "15:00 Almuerzo marinero y comienzo del retorno. Regreso en lancha rápida desde Cabo San Juan hasta la bahía de Taganga (45' de travesía; *nota:* si hay mar picado o marejada fuerte Capitanía suspende las lanchas, regresando en ese caso a pie ~2h por el sendero hasta El Zaino). Traslado al centro histórico de Santa Marta. Check-in y cena en el Callejón del Correo.",
           "hotel": "Casa de Leda, a Kali Hotel / Boutique Hotel Don Pepe (2 habitaciones en mansión histórica restaurada en el centro de Santa Marta, piscina en el patio interior). Calle 18 # 4-61, Santa Marta.",
           "gastro": "*Ceviche mixto* costeño (camarones y pulpo marinados en lima y salsa rosada tradicional colombiana) en *Restaurante Ouzo Santa Marta*.",
           "links": "Casa de Leda: https://kalihotels.com | Ouzo Restaurant: https://ouzosantamarta.com",
@@ -1434,7 +1434,6 @@
           "links": "Bastión Hotel: https://www.bastionluxuryhotel.com | Cartagena UNESCO: https://whc.unesco.org/en/list/285/",
           "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Clock_Tower_CTG_11_2019_1349.jpg/960px-Clock_Tower_CTG_11_2019_1349.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "tags": [
-            "Naturaleza & Aventura",
             "Cultura & Patrimonio",
             "Gran Traslado",
             "Gastronomía"
@@ -1581,7 +1580,6 @@
           "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Cocolise_Isla_Resort%2C_Islas_del_Rosario_%2823938738774%29.jpg/960px-Cocolise_Isla_Resort%2C_Islas_del_Rosario_%2823938738774%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "tags": [
             "Naturaleza & Aventura",
-            "Cultura & Patrimonio",
             "Gran Traslado"
           ],
           "photos": [
@@ -1642,11 +1640,11 @@
         },
         {
           "num": "Día 20",
-          "title": "Regreso a Cartagena: Bocagrande, Joyería de Esmeraldas y Cena de Gala",
-          "transp": "Lancha rápida desde las Islas del Rosario de regreso al Muelle de la Bodeguita en Cartagena (45 min). Traslados locales en vehículo privado por Bocagrande y el centro amurallado.",
-          "morning": "07:30 Ascenso temprano en funicular al Cerro de Monserrate (3.152 msnm): vistas panorámicas sobrecogedoras de toda la metrópolis de Bogotá. A las 10:00, visita guiada imprescindible al *Museo del Oro*: la mayor colección de orfebrería prehispánica del mundo con la legendaria Balsa Muisca de El Dorado, y paseo por las casonas coloniales de La Candelaria y el Museo Botero.",
-          "afternoon": "13:30 Almuerzo tradicional de ajiaco santafereño. Traslado hacia la sabana norte hasta la monumental *Catedral de Sal de Zipaquirá*: colosal templo subterráneo excavado a 180 metros de profundidad en el corazón de una montaña de sal fósil de 250 millones de años. Recorrido por el sobrecogedor Vía Crucis tallado en roca salina y la nave central con su cruz monumental de 16 metros iluminada con tecnología LED.",
-          "evening": "18:00 Regreso a Bogotá. Paseo nocturno por el vibrante barrio gastronómico de Usaquén o la Zona G y cena de autor en un restaurante andino.",
+          "title": "De las Islas a Cartagena – Compras de Artesanías de Autor y Cena de Gala",
+          "transp": "Mañana en las islas. Lancha rápida privada de regreso desde Isla Grande hasta el Muelle de la Bodeguita en Cartagena (salida 14:30, 45 min). Traslados locales en vehículo privado.",
+          "morning": "08:30 Último baño matutino en las aguas caribeñas de Isla Grande. Desayuno con frutas tropicales, arepa de huevo y café colombiano de altura mirando al mar. Tiempo libre para disfrutar de la playa y el arrecife del eco-resort.",
+          "afternoon": "12:30 Almuerzo marinero de despedida en la isla. A las 14:30, embarque en la lancha rápida de retorno a Cartagena. Llegada y check-in en el hotel del centro histórico. Tarde para compras seleccionadas: joyerías certificadas de esmeraldas (opción Museo de la Esmeralda), mochilas Wayuu de La Guajira tejidas en un solo hilo y microlotes de café de especialidad.",
+          "evening": "20:00 Cena de Gala de Despedida en el legendario claustro colonial del *Restaurante 1621* (en el antiguo convento de Santa Clara), una experiencia sensorial de alta cocina maridada. Último brindis por Colombia sobre las murallas.",
           "hotel": "Bastión Luxury Hotel / Sofitel Legend Santa Clara (2 habitaciones de categoría superior en pleno centro amurallado).",
           "gastro": "Menú degustación en *Restaurante 1621*: corvina en costra de achiote con espuma de plátano maduro y volcán de chocolate amargo de Tumaco.",
           "links": "Restaurante 1621 Santa Clara: https://www.sofitellegendsantaclara.com/restaurante-1621/",
@@ -1679,14 +1677,14 @@
         },
         {
           "num": "Día 21",
-          "title": "Cartagena de Indias: Claustro de La Popa y Vuelo de Regreso a España",
-          "transp": "Vehículo privado para la subida al Convento de La Popa y traslado final al Aeropuerto Internacional Rafael Núñez de Cartagena (CTG, 15-20 min).",
-          "morning": "07:30 Ascenso temprano en funicular al Cerro de Monserrate (3.152 msnm): vistas panorámicas sobrecogedoras de toda la metrópolis de Bogotá. A las 10:00, visita guiada imprescindible al *Museo del Oro*: la mayor colección de orfebrería prehispánica del mundo con la legendaria Balsa Muisca de El Dorado, y paseo por las casonas coloniales de La Candelaria y el Museo Botero.",
-          "afternoon": "13:30 Almuerzo tradicional de ajiaco santafereño. Traslado hacia la sabana norte hasta la monumental *Catedral de Sal de Zipaquirá*: colosal templo subterráneo excavado a 180 metros de profundidad en el corazón de una montaña de sal fósil de 250 millones de años. Recorrido por el sobrecogedor Vía Crucis tallado en roca salina y la nave central con su cruz monumental de 16 metros iluminada con tecnología LED.",
-          "evening": "18:00 Regreso a Bogotá. Paseo nocturno por el vibrante barrio gastronómico de Usaquén o la Zona G y cena de autor en un restaurante andino.",
+          "title": "Cartagena - Bogotá y Vuelo Internacional de Regreso a España",
+          "transp": "Traslado privado desde el hotel al Aeropuerto Internacional Rafael Núñez de Cartagena (CTG, 15'). Vuelo doméstico Cartagena -> Bogotá El Dorado (BOG, 1h20'). Conexión en Terminal 1 para el vuelo transatlántico nocturno a España.",
+          "morning": "09:00 Desayuno pausado en el patio del hotel colonial. Último paseo matutino por las plazas tranquilas de San Diego y Fernández de Madrid, fotografiando las fachadas coloniales vestidas de buganvillas antes del calor del mediodía.",
+          "afternoon": "12:00 Check-out del hotel y traslado al aeropuerto de Cartagena. Vuelo doméstico hacia Bogotá El Dorado y conexión de equipajes para el vuelo intercontinental.",
+          "evening": "Embarque en el vuelo transatlántico nocturno de regreso a Madrid / Barcelona (Avianca, Iberia o Air Europa). Noche a bordo tras 21 días recorriendo todos los pisos térmicos de Colombia.",
           "hotel": "Vuelo nocturno transatlántico con destino a España.",
           "gastro": "Último tentempié en el aeropuerto: arequipe artesanal con obleas crujientes y café Juan Valdez edición especial Sierra Nevada.",
-          "links": "Aeropuerto El Dorado Bogotá: https://eldorado.aero",
+          "links": "Aeropuerto Cartagena: https://www.sacsa.com.co | Aeropuerto El Dorado Bogotá: https://eldorado.aero",
           "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Convento_de_Santa_Cruz_de_la_Popa_03.jpg/960px-Convento_de_Santa_Cruz_de_la_Popa_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "tags": [
             "Cultura & Patrimonio",
@@ -1712,6 +1710,28 @@
               "desc": "Vistas aéreas de las cordilleras andinas"
             }
           ]
+        }
+      ],
+      "practical_notes": [
+        {
+          "icon": "🌿",
+          "title": "Cierres Oficiales de Tayrona y Vacuna",
+          "text": "El P.N. Tayrona cierra 3 veces al año por respiro espiritual indígena (habitualmente 1–15 feb, 1–15 jun y 19 oct–2 nov). En julio-agosto y dic-marzo abre con normalidad. Muy recomendable llevar vacuna de fiebre amarilla y seguro médico del parque."
+        },
+        {
+          "icon": "🧥",
+          "title": "Pisos Térmicos: Equipaje 'Cebolla'",
+          "text": "Colombia no tiene estaciones sino altitudes: en Bogotá (2.640m) y Cocora (2.850m) hace fresco/lluvia ligera (10–18°C, llevar polar y chubasquero); en Tatacoa, Tayrona y Cartagena hará calor húmedo (28–34°C)."
+        },
+        {
+          "icon": "🚗",
+          "title": "Claves de Traslados (Días 3 y 7)",
+          "text": "Las carreteras de montaña son lentas: en el Día 3 conviene salir de Bogotá pronto para evitar el atasco de Soacha hacia la Tatacoa; en el Día 7 recomendamos el vuelo de 45' Pereira→Medellín en lugar de ~7h de carretera."
+        },
+        {
+          "icon": "💵",
+          "title": "Efectivo (COP), Seguridad y Propinas",
+          "text": "Llevad pesos en efectivo para Willys en Salento, Tayrona, Tatacoa y mercados (cajeros Bancolombia dentro de centros comerciales). En ciudades usad siempre Uber/Cabify. La propina voluntaria habitual en mesa es el 10%."
         }
       ]
     },
